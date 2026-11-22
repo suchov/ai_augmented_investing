@@ -10,15 +10,27 @@ Workflows and systems for value investing automation.
 
 #### Daily market screening automation
 
-* P/E < 15
-* FCF Yield > 8%
-* Net Debt / EBIDA < 3
-* Insider ownership > 10
-* Baybacks
-* ROIC > 15%
-* Revenue growth > 5%
+Run two parallel screeners so high-reinvestment compounders (early Costco, Amazon,
+serial acquirers like Constellation Software) don't get filtered out by low current FCF Yield.
 
-Create a list of 20-50 candidates.
+**Screener A — Cash-Cow Quality**
+
+* ROIC > 15%
+* Gross Margin > 40%
+* FCF Yield > 6%
+* Net Debt / EBITDA < 2.5x
+* Insider ownership > 10%
+* Buybacks
+
+**Screener B — Reinvestment Machine**
+
+* ROIC > 18%
+* 3-Yr Revenue CAGR > 12%
+* Gross Margin stable or expanding
+* P/E < 22 (ignores low FCF Yield if incremental ROIC is high)
+* Insider ownership > 10%
+
+Merge both lists, deduplicate → 20-50 candidates.
 
 Instruments:
 
@@ -114,7 +126,7 @@ AI critisyze your idea:
 
 #### 1 Scan the entire market (US, Ca, UK, EU)
 
-* companies bellow 5 bln
+* companies $50M - $5B
 * Revenue CAGR > 10%
 * FCF CAGR > 10%
 * ROIC > 15%
@@ -156,8 +168,48 @@ Excellent buisness questions:
 8 Is the company free to adjust prices to inflation?
 9 Will the value added by retained earnings increase the market value of the company?
 
+## Late-Buffett Deep Metrics (computed by AI analyst)
+
+Four capital-allocation mechanics the AI must compute and stress-test from every report:
+
+#### 1 Owner Earnings
+
+`Owner Earnings = Net Income + D&A − Maintenance CapEx ± ΔWorking Capital`
+
+Instruct the AI to separate total CapEx into Maintenance vs Growth CapEx
+using management commentary. Compare to reported FCF — divergence reveals
+accounting vs economic earnings gap.
+
+#### 2 Return on Incremental Invested Capital (ROIIC)
+
+`ROIIC = Δ NOPAT (3–5 yr) / Δ Invested Capital (3–5 yr)`
+
+Did the new capital retained over the last 3–5 years actually generate 15%+
+incremental returns, or is management burning retained earnings on low-return
+diversification?
+
+#### 3 Pricing Power & Inflation Pass-Through Test
+
+Examine gross margins over 3–5 years. When input costs spiked:
+* Margins held / expanded → consumer monopoly (pricing power)
+* Margins compressed → commodity business
+
+#### 4 Capital Allocation Scorecard
+
+How does management deploy FCF?
+* Buybacks below intrinsic value?
+* Bolt-on acquisitions at low multiples?
+* Organic reinvestment into high-ROIC projects?
+* Value-destroying M&A?
+
+Grade: **Excellent / Good / Mediocre / Poor** capital allocator.
+
+---
+
 ## We are specializing on:
 
-Small Cap Value(200mln - 5bln), not in S&P 500
+Micro & Small Cap Value($50M - $5B), not in S&P 500
+
+Hidden compounders universe: UK AIM, Canada TSXV, Europe (Warsaw GPW) — many sit between $50M and $500M.
 
 Resources to [check](resources.md)
