@@ -79,6 +79,35 @@ Valuation:
 
 Results: instead of 8 hours reading get the summary in 10 min.
 
+### Step 2.5 Moat & Management — Primary Filings Beyond ProResearch
+
+InvestingPro PDFs are great for a 10-minute triage, but for small/micro-caps outside
+the US, ProResearch reports often miss nuanced management commentary. This step feeds
+the **Chairman's Letter** from the latest Annual Report (10-K, AIM Annual Report, etc.)
+alongside the ProResearch PDF so the AI can score management quality directly.
+
+#### What the AI evaluates:
+
+**Management Candor** (Buffett's classic test):
+* Does the CEO/Chairman admit mistakes openly, or blame macro headwinds?
+* Are past promises tracked against actual results?
+* Is the tone honest-owner or promotional-IR?
+
+**Capital Allocation Track Record**:
+* How were the last 3–5 years of retained earnings deployed?
+* Acquisition history: accretive bolt-ons or empire-building?
+
+**Moat Evidence from Management's Own Words**:
+* Do they discuss switching costs, customer retention, pricing actions?
+* Any mention of competitive advantages weakening or strengthening?
+
+**Insider Alignment**:
+* Skin in the game — ownership levels, compensation structure
+* Are insiders buying or selling?
+
+Script: `analyze_chairmans_letter.py` — extracts text from the Chairman's Letter PDF
+and runs the management-candor analysis via Claude CLI.
+
 ### Step 3 watchlist checking
 
 AI is curating the watchlist (portfolio).
@@ -206,7 +235,7 @@ Grade: **Excellent / Good / Mediocre / Poor** capital allocator.
 
 ---
 
-## We are specializing on:
+## We are specializing on
 
 Micro & Small Cap Value($50M - $5B), not in S&P 500
 
