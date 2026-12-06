@@ -10,6 +10,9 @@
 # PDF text extraction (used by analyze_reports_cli.py)
 pypdf>=4.0
 
+# YAML config parsing (used by src/pre_buy_gate.py; optional fallback built-in)
+pyyaml>=6.0
+
 # Anthropic API SDK — only needed if you use the API version of the analyst
 # script (analyze_reports.py). Not required for the CLI version. Uncomment if used.
 # anthropic>=0.40

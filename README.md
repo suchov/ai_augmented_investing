@@ -148,6 +148,18 @@ AI criticizes your idea:
 * permanent loss
 * what does the market misses, conclusion
 
+### Step 6 Pre-Buy Decision Gate (Buffett & Munger)
+
+Hard stop before placing any order. Rules in [`PRE_BUY_GATE.md`](PRE_BUY_GATE.md), checklist in [`config/pre_buy_checklist.yaml`](config/pre_buy_checklist.yaml):
+
+* **Margin of Safety** — bear-case tolerance for FCF / margin / multiple compression
+* **Anti-FOMO & Inversion** — fundamental mispricing vs FOMO + 2–3 business failure scenarios
+* **Exit / Kill Criteria** — measurable fundamental triggers (not just price movement)
+* **Cooling-off pause:** 24–48h (`READY_FOR_COOLING_OFF`, `NEEDS_STRESS_TEST`, `REJECTED_BY_GATE`)
+
+Generate a decision record with repo context:
+`python3 src/pre_buy_gate.py <TICKER>` → saves to `decisions/<TICKER>_YYYY-MM-DD.md`
+
 ## Fast growers search
 
 ### Find small businesses with Strong Moats Growing at 15%+ Per Year
