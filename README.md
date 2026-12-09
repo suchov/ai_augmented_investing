@@ -34,11 +34,15 @@ Merge both lists, deduplicate → 20-50 candidates.
 
 Instruments:
 
+* [EODHD](https://eodhd.com/) API (preferred data provider, see note below)
 * Fiscal.ai API
 * Finviz
 * Koyfin
 * SEC filings
 * Claude / ChatGPT
+
+**Data provider note:** After comparing the data providers, [EODHD](https://eodhd.com/)
+looks like the best fit for this system. It is the one to build the screeners on.
 
 Results:
 Stocks search automation
