@@ -1,12 +1,12 @@
 # Decisions Log
 
 <!--
-Запис ТІЛЬКИ в момент дії: buy / sell / add / trim / pass.
-Нові записи — зверху. Кожен запис самодостатній: читається без контексту.
-Заповнюється через інтерв'ю-режим (скажи Claude: "журнал: рішення по TICKER").
+Write an entry ONLY at the moment of action: buy / sell / add / trim / pass.
+New entries go on top. Every entry is self-contained: readable without context.
+Filled in via interview mode (tell Claude: "journal: decision on TICKER").
 
-Calibration-review: раз на квартал, якір — вихід листа Semper Augustus.
-Проход: по кожному запису з review_date у минулому — що передбачав vs що сталось.
+Calibration review: once a quarter, anchored to the release of the Semper Augustus letter.
+Pass: for every entry with a review_date in the past, what I predicted vs what happened.
 -->
 
 ---
@@ -73,34 +73,34 @@ Rule: no reallocation without a named alternative that clears the BRK.B benchmar
 *Benchmark note: BRK.B is the mandatory opportunity-cost benchmark, so this decision is self-referential — the burden of proof sits entirely on the alternative, not on BRK.*
 
 
-## 2026-08-01 · PASS · KNSL (приклад)
+## 2026-08-01 · PASS · KNSL (example)
 
 - **decision:** pass
-- **mispricing_category:** — (не знайдено; quality є, mispricing немає)
-- **thesis:** чудовий underwriter в E&S ніші, але ~7.5x book — оптимізм уже в ціні
-- **must_be_true_to_buy:** book multiple < 5x АБО тимчасовий скандал/страх без пошкодження underwriting-культури
+- **mispricing_category:** — (not found; quality is there, mispricing is not)
+- **thesis:** excellent underwriter in the E&S niche, but ~7.5x book — the optimism is already priced in
+- **must_be_true_to_buy:** book multiple < 5x OR a temporary scandal/fear without damage to the underwriting culture
 - **kill_criteria:** —
-- **confidence:** 80% що на цій ціні forward return < BRK.B
-- **emotional_state:** спокійний, без FOMO
-- **revisit_if:** ціна -35% від сьогоднішньої, або комбінований ratio > 95% два квартали поспіль (ринок панікуватиме — перевірити чи проблема тимчасова)
+- **confidence:** 80% that at this price the forward return < BRK.B
+- **emotional_state:** calm, no FOMO
+- **revisit_if:** price -35% from today's, or combined ratio > 95% two quarters in a row (the market will panic — check whether the problem is temporary)
 - **review_date:** 2027-02-01
 
 ---
 
-## YYYY-MM-DD · BUY · TICKER (шаблон)
+## YYYY-MM-DD · BUY · TICKER (template)
 
 - **decision:** buy | sell | add | trim | pass
-- **price / size:** $X · Y% портфеля
+- **price / size:** $X · Y% of portfolio
 - **mispricing_category:** regulatory_fear | temporary_problem | complexity_overreaction
-- **thesis:** 2-3 речення — чому ринок помиляється і чому я правий
-- **must_be_true:** 2-3 перевірювані твердження
-- **kill_criteria:** що змусить продати незалежно від ціни
-- **expected_outcome:** прибл. річна дохідність + горизонт
+- **thesis:** 2-3 sentences — why the market is wrong and why I'm right
+- **must_be_true:** 2-3 verifiable statements
+- **kill_criteria:** what would force me to sell regardless of price
+- **expected_outcome:** approx. annual return + horizon
 - **confidence:** 0-100%
-- **base_rate_check:** як часто подібні ситуації (ця категорія mispricing) відпрацьовували історично?
-- **vs_BRK:** чому це краще, ніж просто додати в BRK.B? (дефолтна альтернатива)
-- **emotional_state:** втома / азарт / страх / спокій — чесно
-- **review_date:** дата першої перевірки тези
+- **base_rate_check:** how often have similar situations (this mispricing category) worked out historically?
+- **vs_BRK:** why is this better than simply adding to BRK.B? (the default alternative)
+- **emotional_state:** fatigue / excitement / fear / calm — honestly
+- **review_date:** date of the first thesis check
 
 ---
 

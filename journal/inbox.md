@@ -1,14 +1,14 @@
-# Inbox — захоплення ідей
+# Inbox — Idea Capture
 
 <!--
-Формат: - YYYY-MM-DD | TICKER | чому зачепило (одне речення) | джерело
-Без оцінки. Без аналізу. 15 секунд максимум.
-Тріаж робить Claude по команді "розбери inbox".
-Після тріажу рядок видаляється (переїхав у watchlist/ або в decisions.md як pass).
-Позначка `later` = свідомо відкладено, не чіпати при наступному тріажі.
+Format: - YYYY-MM-DD | TICKER | why it caught my eye (one sentence) | source
+No evaluation. No analysis. 15 seconds max.
+Claude does the triage on the command "triage inbox".
+After triage the line is deleted (moved to watchlist/ or to decisions.md as a pass).
+The `later` tag = deliberately postponed, don't touch at the next triage.
 -->
 
-- 2026-08-01 | KNSL | приклад: згадка в листі Q2, ріст комбінованого ratio, ринок панікує | Greenhaven Q2 letter
+- 2026-08-01 | KNSL | example: mentioned in the Q2 letter, combined ratio rising, the market is panicking | Greenhaven Q2 letter
 
 
 - 2026-09-28 | KNSL | Screener of money makers with downtern

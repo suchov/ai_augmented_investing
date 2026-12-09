@@ -2,23 +2,23 @@
 
 - **status:** parked | active | passed
 - **added:** YYYY-MM-DD
-- **source:** де вперше побачив (лист, скринер, новина)
+- **source:** where I first saw it (email, screener, news)
 
-## Чому цікаво
-2-3 речення. Достатньо, щоб через 6 місяців "холодний" ти зрозумів усе з нуля.
+## Why it's interesting
+2-3 sentences. Enough that in 6 months, coming in "cold," you understand everything from scratch.
 
 - **mispricing_category:** regulatory_fear | temporary_problem | complexity_overreaction
-- **quality_check:** що каже про якість бізнесу (moat, ROIC, менеджмент) — одним рядком
+- **quality_check:** what it says about business quality (moat, ROIC, management) — in one line
 
-## Тригери
-- **action_price:** стає цікавою нижче $X (або: multiple < Y)
-- **next_catalyst:** подія + дата → ⚠️ постав у календар "відкрий watchlist/TICKER.md"
-- **kill_criteria:** що вбиває тезу назавжди (тоді status → passed + запис у decisions.md)
+## Triggers
+- **action_price:** becomes interesting below $X (or: multiple < Y)
+- **next_catalyst:** event + date → ⚠️ set a calendar reminder "open watchlist/TICKER.md"
+- **kill_criteria:** what kills the thesis for good (then status → passed + an entry in decisions.md)
 
-## Лог спостережень
-<!-- append-only, новіше зверху; одне речення на запис -->
+## Observation log
+<!-- append-only, newest on top; one sentence per entry -->
 - YYYY-MM-DD: ...
 
-## Питання без відповіді
-<!-- те, що треба дослідити в наступне hyperfocus-вікно -->
+## Open questions
+<!-- things to research in the next hyperfocus window -->
 - [ ] ...

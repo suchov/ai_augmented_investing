@@ -1,109 +1,109 @@
 # HRMY — Harmony Biosciences Holdings (Nasdaq: HRMY)
 
-**Статус:** WATCH — кандидат. **Тип тези: скінченний актив** (патентна ексклюзивність WAKIX спливає ~2030). Ціна ≈ ціна MoS 30% і ≈ мій Bear-сценарій; чекліст не завершений (pre-mortem — чернетка, готівка/ескроу/борг не перевірені).
-**Дата запису:** 2026-11-20
-**Ціна на момент запису:** $32,98 (закриття 19 листопада 2026); капіталізація ~$1,94B; 52-тижневий діапазон $25,90–$43,49; P/E TTM 10,9 (EPS TTM $3,02); консенсус EPS 2026 $3,93 (≈ 8,4x)
-**Джерела:** Q3 2026 пресреліз і 8-K (4 лис. 2026); 10-Q за Q3 2026; TipRanks / Investing.com / Earnings Whispers / Yahoo / Morningstar (котирування, консенсус); власна модель IV (нижче)
+**Status:** WATCH — candidate. **Thesis type: finite-life asset** (WAKIX patent exclusivity expires ~2030). Price ≈ the MoS 30% price and ≈ my Bear scenario; checklist not complete (pre-mortem is a draft, cash/escrow/debt not verified).
+**Date of entry:** 2026-11-20
+**Price at time of entry:** $32.98 (close on November 19, 2026); market cap ~$1.94B; 52-week range $25.90–$43.49; P/E TTM 10.9 (EPS TTM $3.02); 2026 consensus EPS $3.93 (≈ 8.4x)
+**Sources:** Q3 2026 press release and 8-K (Nov 4, 2026); 10-Q for Q3 2026; TipRanks / Investing.com / Earnings Whispers / Yahoo / Morningstar (quotes, consensus); my own IV model (below)
 
 ---
 
-## Теза одним реченням
+## One-sentence thesis
 
-Один препарат із сильним попитом (≈ $1B виручки, +12% у Q3, 400 нових пацієнтів) і готівкою ≈ 53% капіталізації, який ринок оцінює приблизно як мій Bear-сценарій перед втратою ексклюзивності в 2030: ти платиш здебільшого за гроші плюс хвіст прибутків.
+A single drug with strong demand (≈ $1B in revenue, +12% in Q3, 400 new patients) and cash of ≈ 53% of market cap, which the market prices roughly at my Bear scenario ahead of the 2030 loss of exclusivity: you're paying mostly for the cash plus an earnings tail.
 
-## Тип тези і правило виходу
+## Thesis type and exit rule
 
-Це **не компаундер і не «тимчасовий страх»**: актив має кінцеву дату (LOE). Тому продаж за датою/подією, а не лише за ціною. Пропозиція **[ВИРІШИТИ]**: скорочувати частинами при ціні ≥ базової IV ($43,8) або за 12 місяців до LOE (середина 2029), що настане раніше.
+This is **not a compounder and not a "temporary fear"**: the asset has an end date (LOE). So the sale is by date/event, not only by price. Proposal **[DECIDE]**: trim in pieces at a price ≥ base IV ($43.8) or 12 months before LOE (mid-2029), whichever comes first.
 
-## Факти (первинні джерела)
+## Facts (primary sources)
 
-- **Q3 2026:** WAKIX $268,9 млн (+12%), 9 місяців $745,6 млн проти $624,7 млн; приріст пацієнтів 400, ≈ 9 350 середніх пацієнтів. Гайданс 2026 $1,0–1,04 млрд підтверджено.
-- **Прибуток:** EPS $0,81 проти $0,87 торік і консенсусу ~$1,00–1,11. Собівартість 30% виручки (25% торік) через нові роялті MSN; операційні витрати +17% до $134 млн, з них milestone $25 млн за ліцензією MSN.
-- **Баланс:** $1,05 млрд готівки та інвестицій (було $882,5 млн на кінець 2025), генерація $89 млн у Q3.
-- **Пайплайн:** позитивні попередні дані BP-205 (агоніст orexin-2); pitolisant GR: PDUFA 1 квітня 2027; дані pitolisant HD у 2027.
-- **Реакція ринку:** −5…−8% у день звіту (з $37,02), закриття 19 листопада $32,98 (≈ −11% від рівня перед звітом).
+- **Q3 2026:** WAKIX $268.9M (+12%), 9 months $745.6M vs $624.7M; patient adds 400, ≈ 9,350 average patients. 2026 guidance of $1.0–1.04B confirmed.
+- **Earnings:** EPS $0.81 vs $0.87 a year ago and consensus ~$1.00–1.11. Cost of goods 30% of revenue (25% a year ago) due to new MSN royalties; operating expenses +17% to $134M, including a $25M milestone under the MSN license.
+- **Balance sheet:** $1.05B of cash and investments (was $882.5M at end of 2025), $89M generated in Q3.
+- **Pipeline:** positive preliminary BP-205 data (orexin-2 agonist); pitolisant GR: PDUFA April 1, 2027; pitolisant HD data in 2027.
+- **Market reaction:** −5…−8% on the day of the report (from $37.02), close on November 19 at $32.98 (≈ −11% from the pre-report level).
 
-## Патентна хронологія (LOE)
+## Patent timeline (LOE)
 
-- Патенти Orange Book: '947 спливає у вересні 2029, '197 у березні 2030.
-- Lupin і Novugen: ліцензія на дженерик з липня 2030 (за наявності педіатричної ексклюзивності), початково січень 2030; раніше за певних умов.
-- MSN: ліцензійна угода від 25 лютого 2026 (milestone і роялті); платіж в ескроу протягом 9 місяців від дати угоди (≈ кінець листопада 2026), сума мені невідома.
-- Нові формулації мають патенти потенційно до 2044.
-- «Патентні рішення в лютому»: згадка в огляді, мною не підтверджена.
+- Orange Book patents: '947 expires in September 2029, '197 in March 2030.
+- Lupin and Novugen: generic license from July 2030 (if pediatric exclusivity applies), originally January 2030; earlier under certain conditions.
+- MSN: license agreement dated February 25, 2026 (milestone and royalties); payment into escrow within 9 months of the agreement date (≈ end of November 2026), amount unknown to me.
+- New formulations have patents potentially until 2044.
+- "Patent rulings in February": mentioned in a review, not confirmed by me.
 
-## IV: три сценарії
+## IV: three scenarios
 
-Метод: DCF вільного потоку 2027–2036, hurdle 9%, податок 25%, ~59,5 млн акцій, чиста готівка $1,05 млрд (борг і ескроу не враховані). Опція BP-205 додана окремо.
+Method: DCF of free cash flow 2027–2036, hurdle 9%, tax 25%, ~59.5M shares, net cash $1.05B (debt and escrow not accounted for). BP-205 option added separately.
 
 | | Bear | Base | Bull |
 |---|---|---|---|
-| Сюжет | Дженерики з січня 2030 або раніше, конкуренція, нові формулації слабкі | LOE у середині 2030, нові формулації утримують частину виручки | GR/HD розширюють ринок, ексклюзивність нових формул працює |
-| Виручка 2029 / 2031 | $1,15B / $0,35B | $1,32B / $0,68B | $1,44B / $1,17B |
-| Операційна маржа | 28% → 10% | 30% → 20% | 32% → 27% |
-| BP-205 (опція) | $0 | $4 на акцію | $12 на акцію |
-| **Вартість на акцію** | **$30,7** | **$43,8** | **$70,8** |
-| vs $32,98 | −7% | +33% | +115% |
+| Story | Generics from January 2030 or earlier, competition, new formulations weak | LOE in mid-2030, new formulations retain part of revenue | GR/HD expand the market, exclusivity on new formulations works |
+| Revenue 2029 / 2031 | $1.15B / $0.35B | $1.32B / $0.68B | $1.44B / $1.17B |
+| Operating margin | 28% → 10% | 30% → 20% | 32% → 27% |
+| BP-205 (option) | $0 | $4 per share | $12 per share |
+| **Value per share** | **$30.7** | **$43.8** | **$70.8** |
+| vs $32.98 | −7% | +33% | +115% |
 
-Ваги 25/50/25 (суб'єктивні): **зважена $47,2** (при 35/50/15: $43,2; без BP-205: $42,2).
+Weights 25/50/25 (subjective): **weighted $47.2** (at 35/50/15: $43.2; without BP-205: $42.2).
 
 ## Margin of safety
 
-- MoS 25%: **~$35,4**; **MoS 30% (мій чекліст): ~$33,1** — ціна $32,98 приблизно на цьому рівні.
-- Без BP-205 MoS 30% ≈ $29,5.
+- MoS 25%: **~$35.4**; **MoS 30% (my checklist): ~$33.1** — the price of $32.98 is roughly at this level.
+- Without BP-205, MoS 30% ≈ $29.5.
 
-## Чутливість до ставки
+## Sensitivity to the discount rate
 
-| Hurdle | Bear | Base | Bull | Зважена | Ціна MoS 30% |
+| Hurdle | Bear | Base | Bull | Weighted | MoS 30% price |
 |---|---|---|---|---|---|
-| 9% | $30,7 | $43,8 | $70,8 | $47,2 | $33,1 |
-| 10% | $30,4 | $42,8 | $68,0 | $46,0 | $32,2 |
-| 11% | $30,1 | $42,0 | $65,6 | $44,9 | $31,5 |
-| 12% | $29,8 | $41,3 | $63,5 | $44,0 | $30,8 |
+| 9% | $30.7 | $43.8 | $70.8 | $47.2 | $33.1 |
+| 10% | $30.4 | $42.8 | $68.0 | $46.0 | $32.2 |
+| 11% | $30.1 | $42.0 | $65.6 | $44.9 | $31.5 |
+| 12% | $29.8 | $41.3 | $63.5 | $44.0 | $30.8 |
 
-Результат слабо залежить від ставки, бо потоки сконцентровані до 2030.
+The result depends only weakly on the rate, because the cash flows are concentrated before 2030.
 
-## Що закладає ринок
+## What the market is pricing in
 
-Готівка = $17,6 на акцію, решта ціни ≈ $15,3 (EV ≈ $0,9B ≈ 0,9x виручки 2026). Зворотне обчислення: ціна відповідає ймовірності Bear-сценарію ~90% (решта 2:1 Base:Bull).
+Cash = $17.6 per share, the rest of the price ≈ $15.3 (EV ≈ $0.9B ≈ 0.9x 2026 revenue). Reverse calculation: the price corresponds to a ~90% probability of the Bear scenario (the remainder split 2:1 Base:Bull).
 
-## Pre-mortem (чернетка Claude, потребує мого перегляду)
+## Pre-mortem (Claude's draft, needs my review)
 
-| # | Що пішло не так | Ранній сигнал |
+| # | What went wrong | Early signal |
 |---|---|---|
-| 1 | Дженерики раніше за липень 2030 (умови «раніше за певних обставин» спрацювали, нові рішення проти патентів) | Нові патентні рішення, відмова в педіатричній ексклюзивності |
-| 2 | Приріст пацієнтів падає нижче ~100 на квартал, конкуренція агоністів orexin | Net adds < 100 два квартали підряд |
-| 3 | Роялті й R&D з'їдають маржу сильніше за модель | Собівартість > 30% виручки, операційна маржа нижче ~25% без разових статей |
-| 4 | Реальна готівка менша: ескроу MSN, борг, витрати на пайплайн | У 10-K/10-Q: чиста готівка < $0,85 млрд |
-| 5 | pitolisant GR/HD не конвертують пацієнтів, BP-205 провалюється | Відмова FDA 1 квітня 2027; слабкі дані BP-205 |
+| 1 | Generics before July 2030 (the "earlier under certain circumstances" terms kicked in, new rulings against the patents) | New patent rulings, denial of pediatric exclusivity |
+| 2 | Patient adds fall below ~100 per quarter, competition from orexin agonists | Net adds < 100 for two quarters in a row |
+| 3 | Royalties and R&D eat into margin more than the model assumes | Cost of goods > 30% of revenue, operating margin below ~25% excluding one-time items |
+| 4 | Actual cash is lower: MSN escrow, debt, pipeline spending | In the 10-K/10-Q: net cash < $0.85B |
+| 5 | pitolisant GR/HD fail to convert patients, BP-205 fails | FDA rejection on April 1, 2027; weak BP-205 data |
 
-## Обмеження моделі
+## Model limitations
 
-- Кожні $100 млн менше чистої готівки = −$1,7 на акцію; при $0,85 млрд Bear ≈ $27,4.
-- Опція BP-205 і сценарії конкуренції (орексинові агоністи) оцінені умовно; консенсус-цілі аналітиків ($48 середня, діапазон $32–70) ґрунтуються на інших припущеннях.
-- Моя маржа 28–33% перенесена з нормалізованого Q3 (без milestone $25 млн), хоча R&D може зростати.
-- Не змодельовано: викуп акцій, відсотковий дохід на готівку, зміни податку.
+- Every $100M less net cash = −$1.7 per share; at $0.85B, Bear ≈ $27.4.
+- The BP-205 option and competition scenarios (orexin agonists) are valued approximately; analyst consensus targets ($48 average, range $32–70) are based on different assumptions.
+- My 28–33% margin is carried over from the normalized Q3 (excluding the $25M milestone), although R&D may grow.
+- Not modeled: share buybacks, interest income on cash, tax changes.
 
-## Планка альтернативної вартості
+## Opportunity-cost benchmark
 
-BRK.B більше не планка (рішення 2026-11-05). Нова планка **[ВИРІШИТИ]**: hurdle 9% або більше з 9% і дохідності індексу плюс перевага X п.п.
+BRK.B is no longer the benchmark (decision 2026-11-05). New benchmark **[DECIDE]**: a 9% hurdle or more, or the index return plus an edge of X pp.
 
 ## Revisit_if
 
-- **1 квітня 2027:** PDUFA pitolisant GR.
-- **Q4 звіт (~лют./бер. 2027):** net adds, собівартість %, R&D, гайданс 2027, чиста готівка.
-- **Ескроу MSN (≈ кінець листопада 2026):** розмір виплати і залишок готівки.
-- **Патентні новини:** будь-які рішення суду чи заяви про дату LOE; підтвердити, що означають «лютневі рішення».
-- **BP-205:** наступні дані; pitolisant HD (2027).
-- **Ціна:** ≤ $33,1 — зона MoS 30% (за завершеного чекліста); ≥ $43,8 (base IV) — скорочувати частинами; ≥ $47,2 (зважена) — виходити.
+- **April 1, 2027:** PDUFA for pitolisant GR.
+- **Q4 report (~Feb/Mar 2027):** net adds, cost of goods %, R&D, 2027 guidance, net cash.
+- **MSN escrow (≈ end of November 2026):** payment size and remaining cash.
+- **Patent news:** any court rulings or statements about the LOE date; confirm what the "February rulings" mean.
+- **BP-205:** next data; pitolisant HD (2027).
+- **Price:** ≤ $33.1 — MoS 30% zone (once the checklist is complete); ≥ $43.8 (base IV) — trim in pieces; ≥ $47.2 (weighted) — exit.
 
-## Чекліст
+## Checklist
 
-- [x] Теза одним реченням
-- [x] Розумію, як компанія заробляє (один препарат WAKIX + пайплайн)
-- [x] Знаю, що закладає ринок: майже Bear-сценарій перед LOE
-- [x] IV, 3 сценарії (модель побудована разом із Claude; припущення потребують мого перегляду)
-- [~] **Margin of safety ≥30%: виконано на межі ($33,1 проти $32,98), залежить від реальної готівки**
-- [~] **Pre-mortem: чернетка Claude (вище), потребує мого перегляду**
-- [x] Exit/entry triggers визначені (revisit_if)
-- [ ] 48 годин між «цікаво» і ордером: не запущено (рішення = WATCH)
-- [ ] Перевірити: борг, сума ескроу MSN, що означають «лютневі рішення»
+- [x] Thesis in one sentence
+- [x] I understand how the company makes money (one drug, WAKIX + pipeline)
+- [x] I know what the market is pricing in: almost the Bear scenario ahead of LOE
+- [x] IV, 3 scenarios (model built together with Claude; assumptions need my review)
+- [~] **Margin of safety ≥30%: met at the margin ($33.1 vs $32.98), depends on actual cash**
+- [~] **Pre-mortem: Claude's draft (above), needs my review**
+- [x] Exit/entry triggers defined (revisit_if)
+- [ ] 48 hours between "interesting" and the order: not started (decision = WATCH)
+- [ ] Verify: debt, MSN escrow amount, what the "February rulings" mean

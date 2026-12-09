@@ -1,159 +1,159 @@
 # ADYEN — Adyen N.V. (Euronext Amsterdam: ADYEN)
 
-**Статус:** ПОЗИЦІЯ ВІДКРИТА: 9 акцій, середня ціна €822,61 (3 по €848 на 2026-11-18 + 6 по €809,92 на 2026-11-20). Ціна нижча за ціну MoS 30% при hurdle 9–10% (€1 009 / €860), але не при 11% (€750) і не в жорстких стресах. Друга купівля поза запропонованим правилом докупівлі (див. розділ «Купівля і позиція»). Pre-mortem: чернетка Claude нижче, потребує мого перегляду. Перший чекпойнт: FY2026 results (~лютий 2027).
-**Дата запису:** 2026-10-31
-**Ціна на момент запису:** €827 (30 жовт. 2026); капіталізація ~€26,1B; P/E TTM 23,3x (EPS TTM €35,57); −45,6% за рік
-**Джерела:** Q3 2026 business update (28 жовт. 2026); H1 2026 results і shareholder letter; Q3 earnings call; MarketScreener / Investing.com (котирування, консенсус); власна модель IV (нижче)
+**Status:** POSITION OPEN: 9 shares, average price €822.61 (3 at €848 on 2026-11-18 + 6 at €809.92 on 2026-11-20). Price is below the MoS 30% price at a 9–10% hurdle (€1,009 / €860), but not at 11% (€750) and not under harsh stress tests. The second purchase was outside the proposed add-on rule (see the "Purchase and position" section). Pre-mortem: Claude's draft below, needs my review. First checkpoint: FY2026 results (~February 2027).
+**Date of entry:** 2026-10-31
+**Price at time of entry:** €827 (Oct 30, 2026); market cap ~€26.1B; P/E TTM 23.3x (EPS TTM €35.57); −45.6% over the year
+**Sources:** Q3 2026 business update (Oct 28, 2026); H1 2026 results and shareholder letter; Q3 earnings call; MarketScreener / Investing.com (quotes, consensus); my own IV model (below)
 
 ---
 
-## Теза одним реченням
+## One-sentence thesis
 
-Платіжна інфраструктура з власними ліцензіями, яка росте ~20% органічно і набирає частку у великих мерчантів, але стала дешевою на фоні відкликаної цілі EBITDA-маржі й падіння на ~46% за рік; питання не в тому, чи росте бізнес, а в тому, чи залишиться операційний леверидж після інвестиційного циклу.
+Payments infrastructure with its own licenses, growing ~20% organically and gaining share among large merchants, but which has become cheap on the back of a withdrawn EBITDA margin target and a ~46% decline over the year; the question isn't whether the business is growing, but whether operating leverage will remain after the investment cycle.
 
-## Категорія
+## Category
 
-Серійне падіння на формулюваннях гайденсу при непорушених фундаментальних показниках (див. попередній розбір: серпень 2023, серпень 2025, лютий 2026, тепер жовтень 2026). Відмінність цього разу: за реакцією стоїть реальна зміна: відкликано середньострокову ціль маржі.
+A serial selloff on guidance wording with fundamentals intact (see the earlier breakdown: August 2023, August 2025, February 2026, now October 2026). The difference this time: there's a real change behind the reaction — the medium-term margin target was withdrawn.
 
-## Факти (первинні джерела)
+## Facts (primary sources)
 
-- Q3 2026: net revenue €738,1M (+23%, +22% у постійній валюті); Talon.One і Orb додали ~2пп, тож органіка ≈ 20% (моя арифметика); processed volume €451,1B (+30%)
-- Digital: €387,4M (+16%, +14% cc), volume +28%; Unified Commerce: €250,5M (+29%), volume +22%; Platforms: €100,2M (+46%), volume +55%; 46 платформ із обсягом >€1B на рік (було 31)
-- Активні бізнес-клієнти: 312 000 (+48%)
-- Гайденс: ріст 2026 21–23% cc (без змін); **EBITDA-маржа 2026 = 50%; середньострокову ціль EBITDA (>55% до 2028) скасовано "заради гнучкості"**; capex 7% виручки 2026, далі нормалізація
-- Реакція: акція −12% 28 жовтня; Jefferies знизив ціль до €1 077 (з €1 233), Buy; консенсус Buy, середня ціль ~€1 317 (34 аналітики)
-- H1 2026: net revenue €1 302,9M (+19%), EBITDA €641,5M (49%), FCF €553,4M (86% EBITDA), capex 5% виручки, чистий прибуток €544,1M (+13%)
-- Якість FCF: фінансовий дохід H1 €143,2M; net interest income впав на ~75% (€8,6M проти ~€34,5M); take rate 16,2 bps проти 16,8 bps
-- Баланс: готівка €12,4B, з них €4,9B за вирахуванням зобов'язань перед мерчантами; менеджмент зазначав, що доступна для M&A і викупу частка невелика
-- FY2025: EBITDA-маржа 53%, FCF conversion 87%, capex 5%
+- Q3 2026: net revenue €738.1M (+23%, +22% constant currency); Talon.One and Orb added ~2pp, so organic ≈ 20% (my arithmetic); processed volume €451.1B (+30%)
+- Digital: €387.4M (+16%, +14% cc), volume +28%; Unified Commerce: €250.5M (+29%), volume +22%; Platforms: €100.2M (+46%), volume +55%; 46 platforms with volume >€1B per year (was 31)
+- Active business customers: 312,000 (+48%)
+- Guidance: 2026 growth 21–23% cc (unchanged); **2026 EBITDA margin = 50%; the medium-term EBITDA target (>55% by 2028) was withdrawn "for flexibility"**; capex 7% of revenue in 2026, then normalizing
+- Reaction: stock −12% on October 28; Jefferies cut its target to €1,077 (from €1,233), Buy; consensus Buy, average target ~€1,317 (34 analysts)
+- H1 2026: net revenue €1,302.9M (+19%), EBITDA €641.5M (49%), FCF €553.4M (86% of EBITDA), capex 5% of revenue, net income €544.1M (+13%)
+- FCF quality: H1 financial income €143.2M; net interest income fell ~75% (€8.6M vs ~€34.5M); take rate 16.2 bps vs 16.8 bps
+- Balance sheet: cash €12.4B, of which €4.9B net of merchant liabilities; management noted that the portion available for M&A and buybacks is small
+- FY2025: EBITDA margin 53%, FCF conversion 87%, capex 5%
 
-## Що закладено в ціну
+## What's priced in
 
-Моя базова IV дорівнює ціні лише якщо щорічний ріст виручки нижчий на ~7,8пп (CAGR ~3%, пізніше від'ємний) або hurdle ~13%. Ціна лежить між моїм стрес-кейсом (€699) і bear (€942).
+My base IV equals the price only if annual revenue growth is lower by ~7.8pp (CAGR ~3%, later negative) or the hurdle is ~13%. The price sits between my stress case (€699) and bear (€942).
 
-## IV: три сценарії
+## IV: three scenarios
 
-Метод: FCF до акціонера 2027–2036 + термінальна вартість, hurdle 9%, 31,57M акцій. FCF = EBITDA × конверсія. Виручка 2026E ≈ €2,84B (H1 + Q3 + оцінка Q4). Чиста готівка: додано лише €2,0B (кожен €1B ≈ €32 на акцію). Ваги 25/50/25 суб'єктивні.
+Method: FCF to shareholders 2027–2036 + terminal value, hurdle 9%, 31.57M shares. FCF = EBITDA × conversion. 2026E revenue ≈ €2.84B (H1 + Q3 + Q4 estimate). Net cash: only €2.0B added (each €1B ≈ €32 per share). The 25/50/25 weights are subjective.
 
 | | Bear | Base | Bull |
 |---|---|---|---|
-| Ріст виручки 2027 → 2036 | 15% → 4% | 19% → 5% | 22% → 6% |
-| Виручка 2036 (CAGR) | €6,2B (8,1%) | €8,1B (11,0%) | €9,8B (13,2%) |
-| EBITDA-маржа | 49–50% | 51% → 54% | 52% → 58% |
+| Revenue growth 2027 → 2036 | 15% → 4% | 19% → 5% | 22% → 6% |
+| Revenue 2036 (CAGR) | €6.2B (8.1%) | €8.1B (11.0%) | €9.8B (13.2%) |
+| EBITDA margin | 49–50% | 51% → 54% | 52% → 58% |
 | FCF / EBITDA | 75% | 82% | 86% |
-| Термінальний ріст | 2,5% | 3% | 3,5% |
-| **IV на акцію** | **€942** | **€1 422** | **€1 978** |
+| Terminal growth | 2.5% | 3% | 3.5% |
+| **IV per share** | **€942** | **€1,422** | **€1,978** |
 | vs €827 | +14% | +72% | +139% |
 
-**Зважена IV: €1 441** (+74% до ціни). Термінальна вартість 58–66% оцінки.
+**Weighted IV: €1,441** (+74% to the price). Terminal value 58–66% of the valuation.
 
 ## Margin of safety
 
-- MoS 25%: **€1 081**
-- **MoS 30% (мій чекліст): €1 009** — поточна ціна на ~18% нижча
-- Чутливість до hurdle:
+- MoS 25%: **€1,081**
+- **MoS 30% (my checklist): €1,009** — the current price is ~18% below it
+- Sensitivity to hurdle:
 
-| Hurdle | Зважена IV | Ціна MoS 30% |
+| Hurdle | Weighted IV | MoS 30% price |
 |---|---|---|
-| 8% | €1 741 | €1 219 |
-| 9% | €1 441 | €1 009 |
-| 10% | €1 229 | €860 |
-| 11% | €1 071 | €750 |
+| 8% | €1,741 | €1,219 |
+| 9% | €1,441 | €1,009 |
+| 10% | €1,229 | €860 |
+| 11% | €1,071 | €750 |
 
-MoS 30% виконується до hurdle ~10%; при 11% ні.
+MoS 30% is met up to a hurdle of ~10%; at 11% it is not.
 
-## Стрес-тести базового кейсу (9%)
+## Base case stress tests (9%)
 
-| Тест | IV на акцію |
+| Test | IV per share |
 |---|---|
-| FCF/EBITDA 70% (прибрати фінансовий дохід) | €1 224 |
-| EBITDA-маржа 50% без росту | €1 326 |
-| Ріст на 3пп нижчий щороку | €1 150 |
-| Усе три разом | €928 |
-| Ріст −5пп, маржа 48%, конверсія 70%, термінальний 2% | €719 |
-| Окремий стрес (ріст 12% → 3%, маржа 45%, конверсія 72%) | €699 |
+| FCF/EBITDA 70% (strip out financial income) | €1,224 |
+| EBITDA margin 50% with no expansion | €1,326 |
+| Growth 3pp lower each year | €1,150 |
+| All three together | €928 |
+| Growth −5pp, margin 48%, conversion 70%, terminal 2% | €719 |
+| Separate stress (growth 12% → 3%, margin 45%, conversion 72%) | €699 |
 
-## Обмеження моделі
+## Model limitations
 
-- FCF містить фінансовий дохід; при зниженні ставок конверсія впаде
-- Ціль маржі скасовано: 54% у base це мої припущення, не гайденс
-- Не змодельовано: SBC і розмиття, FX; bear не найгірший випадок
-- Готівка €2,0B обрана консервативно; реальна доступна частка невідома
-- Ваги сценаріїв суб'єктивні
+- FCF includes financial income; if rates fall, conversion will drop
+- The margin target was withdrawn: 54% in base is my assumption, not guidance
+- Not modeled: SBC and dilution, FX; bear is not the worst case
+- The €2.0B cash figure was chosen conservatively; the actual available portion is unknown
+- Scenario weights are subjective
 
-## Баффетівський тест: чи "money-making machine"?
+## Buffett test: is it a "money-making machine"?
 
-**Висновок:** компаундер із машинною економікою, але не підтверджена "машина" в повному баффетівському значенні. Економіка є, доведеної стійкості цін і маржі ще немає.
+**Conclusion:** a compounder with machine-like economics, but not a confirmed "machine" in the full Buffett sense. The economics are there; proven durability of pricing and margins is not yet.
 
-| Критерій | Що бачимо | Оцінка |
+| Criterion | What we see | Rating |
 |---|---|---|
-| Капіталоощадність | EBITDA-маржа 49–53%, FCF 86–87% від EBITDA, capex 5% виручки (7% у 2026, тимчасово через дата-центри) | ✓ |
-| Віддача на капітал | ROE ~19% (чистий прибуток TTM ~€1,13B / капітал ~€5,9B на 30 черв.; моя арифметика); на операційний капітал вище, але частина готівки регуляторна, тож точного числа немає | ✓ / ~ |
-| Зростання | органіка ~20% на рік; чистий прибуток зростав щороку (~€470M у 2021 → ~€1,06B у 2025, ≈23% на рік за моїми попередніми даними) | ✓ |
-| Цінова влада | take rate падає (16,8 → 16,2 bps) за дизайном: чим більший клієнт, тим нижча ціна; у 2023 Stripe показав, що моат треба захищати | ✗ / ~ |
-| Передбачуваність | гайденс зростання стабільний, але ціль маржі скасовано; частина FCF це фінансовий дохід, що залежить від ставок | ~ |
-| Розподіл капіталу | без дивідендів і викупів; гроші йдуть в інвестиції та придбання (Talon.One, Orb), віддача ще не доведена; CFO тимчасовий | ~ |
-| Баланс | без боргу | ✓ |
+| Capital efficiency | EBITDA margin 49–53%, FCF 86–87% of EBITDA, capex 5% of revenue (7% in 2026, temporarily due to data centers) | ✓ |
+| Return on capital | ROE ~19% (TTM net income ~€1.13B / equity ~€5.9B as of Jun 30; my arithmetic); higher on operating capital, but part of the cash is regulatory, so there's no precise figure | ✓ / ~ |
+| Growth | organic ~20% a year; net income grew every year (~€470M in 2021 → ~€1.06B in 2025, ≈23% a year per my earlier data) | ✓ |
+| Pricing power | take rate falling (16.8 → 16.2 bps) by design: the bigger the customer, the lower the price; in 2023 Stripe showed that the moat has to be defended | ✗ / ~ |
+| Predictability | growth guidance is stable, but the margin target was withdrawn; part of FCF is financial income, which depends on rates | ~ |
+| Capital allocation | no dividends or buybacks; money goes into investments and acquisitions (Talon.One, Orb), return not yet proven; CFO is interim | ~ |
+| Balance sheet | no debt | ✓ |
 
-**Чому це не "See's Candies":** типова баффетівська машина піднімає ціни, не втрачаючи клієнтів. У Adyen моат на інфраструктурі й ліцензіях, а економіка тримається на масштабі й низькій собівартості, тому ціна для кожного великого клієнта з ростом обсягів знижується. У H1 чистий прибуток +13% при виручці +19% (маржа стискається під інвестиції); близько чверті FCF за півріччя це фінансовий дохід (€143M із €553M, моя арифметика).
+**Why it's not "See's Candies":** the typical Buffett machine raises prices without losing customers. At Adyen the moat is in infrastructure and licenses, and the economics rest on scale and low unit cost, so the price for each large customer falls as volumes grow. In H1 net income was +13% on revenue +19% (margin compressing under investment); about a quarter of H1 FCF is financial income (€143M of €553M, my arithmetic).
 
-**Порівняння з AmEx:** AmEx = "машина з доведеною конверсією" (ROE 34%, ціноутворення через комісії, ріст ~10%). Adyen росте швидше й чистіший за капіталоощадністю, але даних про стійкість маржі та цін менше.
+**Comparison with AmEx:** AmEx = a "machine with proven conversion" (ROE 34%, pricing via fees, growth ~10%). Adyen grows faster and is cleaner on capital efficiency, but there is less data on durability of margins and pricing.
 
-**Що зробило б Adyen "машиною" в його сенсі:**
-- take rate стабілізується або падає повільніше за ріст обсягів
-- повернення до цілі EBITDA-маржі понад 55%, яку скасовано у жовтні 2026
-- частка фінансового доходу у FCF знижується, ядро операційного cash flow росте
-- Orb і Talon.One показують віддачу, а не лише додають виручку
+**What would make Adyen a "machine" in his sense:**
+- take rate stabilizes or falls more slowly than volume growth
+- a return to the EBITDA margin target above 55%, which was withdrawn in October 2026
+- the share of financial income in FCF declines, the core of operating cash flow grows
+- Orb and Talon.One show returns, rather than merely adding revenue
 
-## Купівля і позиція
+## Purchase and position
 
-| Дата | Операція | Ціна | Сума |
+| Date | Transaction | Price | Amount |
 |---|---|---|---|
-| 2026-11-18 | Куплено 3 акції | €848,00 | €2 544,00 |
-| 2026-11-20 | Куплено 6 акцій | €809,92 | €4 859,52 |
-| **Разом** | **9 акцій** | **середня €822,61** | **€7 403,52** |
+| 2026-11-18 | Bought 3 shares | €848.00 | €2,544.00 |
+| 2026-11-20 | Bought 6 shares | €809.92 | €4,859.52 |
+| **Total** | **9 shares** | **average €822.61** | **€7,403.52** |
 
-- **Розмір:** ≈ 4% портфеля (моя оцінка; якщо портфель ≈ $200 тис.). Це в межах запропонованого ліміту 5–10% на супутникову позицію, але ліміт ще **[ВИРІШИТИ]** (розділ 5 політики).
-- **Чому за політикою:** ціна нижча за ціну запасу міцності 30% при hurdle 9–10% (€1 009 / €860); у таблиці 6.1 це зона «купувати, якщо пройдено чекліст»; базовий сценарій дає ≈ 13% на рік при цій ціні.
-- **Чого це не доводить:** при hurdle 11% (ціна MoS 30% = €750) і в жорстких стресах (€699–€719) запасу міцності немає.
-- **Відхилення від правила докупівлі:** пропозиція була докуповувати лише після FY2026 results (лютий 2027) або при ціні ≤ €750. Друга купівля (€809,92) відбулася раніше. Це свідома докупівля. **Причина: [ВПИСАТИ СВОЇМИ СЛОВАМИ]** (наприклад: нова нижча ціна при незмінній тезі, зниження середньої ціни, ціна поблизу 52-тижневого мінімуму €772,40).
-- **Теза на дату другої купівлі:** нових новин про Adyen я не знайшла; жоден сигнал pre-mortem не спрацював; падіння ціни без зміни фундаменту.
-- **Ризик позиції (за моєю арифметикою, 9 акцій):** при €772,40 (52-тижневий мінімум) −6% (≈ −€452); при €750 −9% (≈ −€654); при €699 (мій стрес-кейс) −15% (≈ −€1 113).
-- **Правило далі:** докуповувати лише з письмовою причиною і лише якщо жоден сигнал pre-mortem не спрацював; якщо спрацював один сигнал із розділу pre-mortem, докупівля не виконується до перегляду.
+- **Size:** ≈ 4% of the portfolio (my estimate; assuming the portfolio ≈ $200K). This is within the proposed 5–10% limit for a satellite position, but the limit is still **[DECIDE]** (section 5 of the policy).
+- **Why this is within policy:** the price is below the 30% margin-of-safety price at a 9–10% hurdle (€1,009 / €860); in table 6.1 this is the "buy if the checklist is passed" zone; the base scenario gives ≈ 13% a year at this price.
+- **What this doesn't prove:** at an 11% hurdle (MoS 30% price = €750) and under harsh stress tests (€699–€719) there is no margin of safety.
+- **Deviation from the add-on rule:** the proposal was to add only after FY2026 results (February 2027) or at a price ≤ €750. The second purchase (€809.92) happened earlier. This was a deliberate add. **Reason: [FILL IN IN MY OWN WORDS]** (for example: a new lower price with the thesis unchanged, lowering the average price, price near the 52-week low of €772.40).
+- **Thesis as of the date of the second purchase:** I found no new news about Adyen; no pre-mortem signal triggered; the price fell with no change in fundamentals.
+- **Position risk (by my arithmetic, 9 shares):** at €772.40 (52-week low) −6% (≈ −€452); at €750 −9% (≈ −€654); at €699 (my stress case) −15% (≈ −€1,113).
+- **Rule going forward:** add only with a written reason and only if no pre-mortem signal has triggered; if one signal from the pre-mortem section has triggered, no add until after a review.
 
-## Pre-mortem (чернетка Claude, потребує мого перегляду)
+## Pre-mortem (Claude's draft, needs my review)
 
-Уявляю, що через 2–3 роки теза зламалася. Найімовірніші причини, ранні сигнали й дії:
+I imagine that in 2–3 years the thesis has broken. The most likely causes, early signals, and actions:
 
-| # | Що пішло не так | Ранній сигнал | Дія |
+| # | What went wrong | Early signal | Action |
 |---|---|---|---|
-| 1 | **Take rate** падає швидше за обсяги: великі клієнти перемовляють ціни, конкуренція (Stripe та інші) | Приріст виручки відстає від обсягів сильніше, ніж зараз (Digital: виручка +16% проти обсягів +28%) | Перерахувати bear/base; зменшити ваги base |
-| 2 | **Маржа** не повертається до 54–55%: Orb і Talon.One не окуповуються, інвестиції лишаються високими | Гайданс 2027 EBITDA-маржі нижче 50%; нова відмова від цілей | Перерахувати модель із маржею 48–50% |
-| 3 | **Органіка** сповільнюється нижче ~18% cc без поглинань | Органічний ріст у звітах нижче 18% два квартали поспіль | Знизити базовий ріст на 3 п.п.; перегляд |
-| 4 | **Фінансовий дохід** у FCF падає разом зі ставками | Net interest income і фінансовий дохід далі скорочуються; конверсія FCF < 75% | Використати конверсію 70% у базовому кейсі |
-| 5 | **Переоцінка** мультиплікатора при зростанні нижче очікувань | Кілька «розчарувань» на формулюваннях гайденсу без зміни фундаменту (було в серпні 2023, 2025, лютому 2026) | Не продавати лише за ціною; тримати за тезою |
-| 6 | **Регуляція/ліцензії** (еквайринг, AML, ЄС) | Регуляторні розслідування, обмеження ліцензій | Перегляд протягом тижня |
+| 1 | **Take rate** falls faster than volume: large customers renegotiate pricing, competition (Stripe and others) | Revenue growth lags volume more than now (Digital: revenue +16% vs volume +28%) | Recalculate bear/base; reduce base weights |
+| 2 | **Margin** doesn't return to 54–55%: Orb and Talon.One don't pay back, investment stays high | 2027 EBITDA margin guidance below 50%; a new withdrawal of targets | Recalculate the model with a 48–50% margin |
+| 3 | **Organic growth** slows below ~18% cc without acquisitions | Organic growth in reports below 18% two quarters in a row | Lower base growth by 3 pp; review |
+| 4 | **Financial income** in FCF falls along with rates | Net interest income and financial income keep shrinking; FCF conversion < 75% | Use 70% conversion in the base case |
+| 5 | **Multiple de-rating** as growth disappoints | Several "disappointments" on guidance wording with no change in fundamentals (happened in August 2023, 2025, February 2026) | Don't sell on price alone; hold on the thesis |
+| 6 | **Regulation/licenses** (acquiring, AML, EU) | Regulatory investigations, license restrictions | Review within a week |
 
-**Правило виходу:** два сигнали одночасно (будь-які з п. 1–4) або один регуляторний → перегляд протягом тижня; якщо pre-mortem-сценарій реалізувався → продаж частинами. Одного падіння ціни без зміни тези замало для продажу.
+**Exit rule:** two signals at once (any from items 1–4) or one regulatory signal → review within a week; if a pre-mortem scenario has materialized → sell in pieces. A price decline alone with no change in the thesis is not enough to sell.
 
-## Порівняння з BRK.B (обов'язкове поле)
+## Comparison with BRK.B (required field)
 
-IV BRK.B за цією ж моделлю тут не порахований, тож не доведено, що ADYEN краще, ніж докупити BRK.B. Правило: ADYEN розглядати, лише коли очікувана дохідність від ціни входу (з урахуванням стрес-кейсу) перевищує BRK.B.
+BRK.B's IV is not calculated here with the same model, so it's not proven that ADYEN is better than buying more BRK.B. Rule: consider ADYEN only when the expected return from the entry price (accounting for the stress case) exceeds BRK.B.
 
 ## Revisit_if
 
-- **FY2026 results (~лютий 2027): перший чекпойнт.** Перевірити: органічний ріст без Talon.One/Orb (≈20% cc), гайденс 2027 по виручці й EBITDA-маржі, чи нормалізується capex до ~5%, динаміка take rate, інтеграція Orb і Talon.One, чи повернуть цільову маржу
-- Якщо маржа 2027 < 50% або органічний ріст < 18% → перерахувати bear/base
-- Якщо hurdle > 10% → MoS 30% не виконується (ціна MoS ≤ €860)
-- Регуляторні або конкурентні новини (Stripe, нові модулі приватності/AI-агентів) → перегляд ваг
+- **FY2026 results (~February 2027): first checkpoint.** Check: organic growth excluding Talon.One/Orb (≈20% cc), 2027 guidance for revenue and EBITDA margin, whether capex normalizes to ~5%, take rate trend, integration of Orb and Talon.One, whether the target margin is reinstated
+- If 2027 margin < 50% or organic growth < 18% → recalculate bear/base
+- If hurdle > 10% → MoS 30% is not met (MoS price ≤ €860)
+- Regulatory or competitive news (Stripe, new privacy/AI-agent modules) → review the weights
 
-## Чекліст
+## Checklist
 
-- [x] Теза одним реченням
-- [x] Розумію, як компанія заробляє (take rate на обсягах, три стовпи: Digital / Unified Commerce / Platforms)
-- [x] Знаю, що закладає ринок: дуже низький ріст або високий hurdle; чому, не доведено
-- [x] IV, 3 сценарії + стрес (модель побудована разом із Claude; припущення потребують мого перегляду)
-- [ ] **Margin of safety ≥30%: виконано при hurdle 9–10% (€1 009 / €860), НЕ виконано при 11% (€750) і в жорстких стресах (€699–€719)**
-- [~] **Pre-mortem: чернетка від Claude (розділ вище), потребує мого перегляду**
-- [x] Exit/entry triggers визначені (revisit_if)
-- [x] 48 годин: пройшло (ідея в журналі з 2026-10-31, купівлі 2026-11-18 і 2026-11-20)
+- [x] Thesis in one sentence
+- [x] I understand how the company makes money (take rate on volume, three pillars: Digital / Unified Commerce / Platforms)
+- [x] I know what the market is pricing in: very low growth or a high hurdle; why, not proven
+- [x] IV, 3 scenarios + stress (model built together with Claude; assumptions need my review)
+- [ ] **Margin of safety ≥30%: met at a 9–10% hurdle (€1,009 / €860), NOT met at 11% (€750) and under harsh stress tests (€699–€719)**
+- [~] **Pre-mortem: Claude's draft (section above), needs my review**
+- [x] Exit/entry triggers defined (revisit_if)
+- [x] 48 hours: passed (idea in the journal since 2026-10-31, purchases on 2026-11-18 and 2026-11-20)

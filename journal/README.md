@@ -1,52 +1,52 @@
-# Decision Journal — зовнішній мозок для value investing
+# Decision Journal — an External Brain for Value Investing
 
-Система з трьох файлів + інтерв'ю-режим для Claude CLI.
-Розрахована на AuDHD-профіль: zero blank pages, zero щоденної дисципліни,
-кожен запис самодостатній, ініціація через діалог.
+A system of three files + an interview mode for the Claude CLI.
+Designed for an AuDHD profile: zero blank pages, zero daily discipline,
+every entry self-contained, initiation through dialogue.
 
-## Структура
+## Structure
 
 ```
 journal/
-├── inbox.md                     # захоплення ідей, 15 секунд на запис
-├── decisions.md                 # журнал рішень (buy / sell / pass)
+├── inbox.md                     # idea capture, 15 seconds per entry
+├── decisions.md                 # decision log (buy / sell / pass)
 ├── watchlist/
-│   ├── _TEMPLATE.md             # шаблон для нового тікера
-│   └── PGR.md                   # приклад заповненого файлу
+│   ├── _TEMPLATE.md             # template for a new ticker
+│   └── PGR.md                   # example of a filled-in file
 └── .claude/skills/journal/
-    └── SKILL.md                 # інтерв'ю-режим для Claude Code
+    └── SKILL.md                 # interview mode for Claude Code
 ```
 
 ## Workflow
 
-1. **Захоплення.** Побачив тікер → один рядок в `inbox.md`. Без оцінки.
-   Правило 30 секунд: не записав одразу — ідеї не існує.
+1. **Capture.** Saw a ticker → one line in `inbox.md`. No evaluation.
+   The 30-second rule: if you didn't write it down right away, the idea doesn't exist.
 
-2. **Тріаж (коли є hyperfocus-вікно).** Запускаєш `claude` в корені репо і кажеш
-   `розбери inbox` — Claude проходить по рядках, ставить питання по кожному,
-   і або створює `watchlist/TICKER.md`, або пише pass-запис у `decisions.md`,
-   або лишає в inbox з позначкою `later`.
+2. **Triage (when there's a hyperfocus window).** Run `claude` in the repo root and say
+   `triage inbox` — Claude goes through the lines, asks questions about each one,
+   and either creates `watchlist/TICKER.md`, or writes a pass entry in `decisions.md`,
+   or leaves it in the inbox with the `later` tag.
 
-3. **Рішення.** Купуєш / продаєш / свідомо відмовляєшся → кажеш Claude
-   `журнал: рішення по TICKER` — він інтерв'ює тебе і пише запис у `decisions.md`.
+3. **Decision.** Buy / sell / deliberately decline → tell Claude
+   `journal: decision on TICKER` — it interviews you and writes the entry in `decisions.md`.
 
-4. **Review без сили волі.** Кожен watchlist-файл має `next_catalyst` з датою →
-   постав календарну подію з текстом "відкрий watchlist/TICKER.md".
-   Тригер зовнішній, прив'язаний до конкретного файлу.
-   Квартальний calibration-проход — якір: вихід листа Semper Augustus.
+4. **Review without willpower.** Every watchlist file has a `next_catalyst` with a date →
+   set a calendar event with the text "open watchlist/TICKER.md".
+   The trigger is external, tied to a specific file.
+   The quarterly calibration pass is anchored to the release of the Semper Augustus letter.
 
-## Ключові правила
+## Key Rules
 
-- **Pass log — найцінніша частина.** Кожна відмова записується з причиною
-  і умовою повернення (`revisit_if`). Це захист від повторного дослідження
-  того самого тікера через 4 місяці.
-- **Один активний домен.** Файли не вимагають підтримки. Якщо інвестування
-  запарковане на місяць — система нічого не втрачає, все лежить у файлах.
-- **Claude читає журнал сам.** При аналізі нової ідеї в pipeline Claude
-  спочатку грепає decisions.md і watchlist/ — і каже, якщо ти це вже дивився.
+- **The pass log is the most valuable part.** Every pass is recorded with the reason
+  and a condition for coming back (`revisit_if`). It protects against re-researching
+  the same ticker 4 months later.
+- **One active domain.** The files require no maintenance. If investing
+  is parked for a month, the system loses nothing; everything sits in the files.
+- **Claude reads the journal on its own.** When analyzing a new idea in the pipeline, Claude
+  first greps decisions.md and watchlist/ — and tells you if you've already looked at it.
 
-## Інтеграція в ai_augmented_investing
+## Integration into ai_augmented_investing
 
-Скопіюй вміст цієї папки в корінь репо (або в підпапку `journal/`,
-тоді онови шляхи в SKILL.md). Skill підхопиться автоматично,
-якщо `.claude/skills/journal/SKILL.md` лежить у корені проєкту.
+Copy the contents of this folder into the repo root (or into a `journal/` subfolder,
+then update the paths in SKILL.md). The skill is picked up automatically
+if `.claude/skills/journal/SKILL.md` sits in the project root.

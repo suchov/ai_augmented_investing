@@ -1,96 +1,96 @@
-# Чекліст перед покупкою
+# Pre-Purchase Checklist
 
-> Правило: ордер не виставляється, поки всі секції не пройдені.
-> Будь-яке "ні" у СТОП-питаннях = не купую сьогодні. Компанія нікуди не дінеться, а якщо дінеться — буде наступна.
-> Заповнений чекліст зберігається разом із записом у журналі.
-> Обов'язковий фінальний гейт перед ордером: [`../PRE_BUY_GATE.md`](../PRE_BUY_GATE.md) (`python3 src/pre_buy_gate.py <TICKER>` → `decisions/<TICKER>_YYYY-MM-DD.md`).
+> Rule: no order is placed until every section is completed.
+> Any "no" on the STOP questions = I don't buy today. The company isn't going anywhere, and if it does — there will be another one.
+> The completed checklist is stored together with the journal entry.
+> Mandatory final gate before an order: [`../PRE_BUY_GATE.md`](../PRE_BUY_GATE.md) (`python3 src/pre_buy_gate.py <TICKER>` → `decisions/<TICKER>_YYYY-MM-DD.md`).
 
-**Тикер:** ___ **Дата:** ___ **Ціна на момент чеклісту:** ___
-
----
-
-## Секція 0 — СТОП-питання (будь-яке "ні" = стоп)
-
-- [ ] Теза записана в журналі одним реченням?
-- [ ] Я розумію, як компанія заробляє гроші? (можу пояснити за 2 хвилини без папірця)
-- [ ] Я знаю, ЧОМУ ринок зараз помиляється? (хто продає і чому)
-- [ ] Intrinsic value порахований МНОЮ (не InvestingPro, не аналітики), 3 сценарії?
-- [ ] Margin of safety ≥ 30% до base case?
-- [ ] Pre-mortem написаний?
-- [ ] Exit triggers визначені й записані?
-- [ ] Це рішення прийняте НЕ в день, коли я побачив ідею? (мінімум 48 годин між "цікаво" і ордером)
+**Ticker:** ___ **Date:** ___ **Price at time of checklist:** ___
 
 ---
 
-## Секція 1 — Бізнес (питання Баффета)
+## Section 0 — STOP questions (any "no" = stop)
 
-- [ ] Є identifiable moat? Тип: switching costs / network effects / brand / regulatory / cost advantage / data
-- [ ] Earnings стабільні і з висхідним трендом (5-10 років)?
-- [ ] Консервативне фінансування? Net Debt / EBITDA < 3
-- [ ] ROIC > 15% стабільно (не один вдалий рік)?
-- [ ] Компанія може підіймати ціни разом з інфляцією без втрати клієнтів?
-- [ ] Retained earnings реінвестуються з високим returns АБО повертаються через buyback?
-- [ ] Хто головні конкуренти і чому вони не з'їдять цю компанію за 5 років?
+- [ ] Is the thesis written in the journal in one sentence?
+- [ ] Do I understand how the company makes money? (can I explain it in 2 minutes without notes)
+- [ ] Do I know WHY the market is wrong right now? (who is selling and why)
+- [ ] Intrinsic value calculated BY ME (not InvestingPro, not analysts), 3 scenarios?
+- [ ] Margin of safety ≥ 30% to the base case?
+- [ ] Pre-mortem written?
+- [ ] Exit triggers defined and written down?
+- [ ] Is this decision NOT being made on the day I saw the idea? (minimum 48 hours between "interesting" and the order)
 
-**Червоні прапори бізнесу (кожен = мінус до conviction):**
-- [ ] Виручка залежить від 1-2 клієнтів (>20% від одного)
-- [ ] Індустрія у структурному занепаді (не циклічному!)
-- [ ] "Дешевизна" тримається на одному аномально прибутковому році
+---
 
-## Секція 2 — Менеджмент і інсайдери
+## Section 1 — Business (Buffett's questions)
+
+- [ ] Is there an identifiable moat? Type: switching costs / network effects / brand / regulatory / cost advantage / data
+- [ ] Are earnings stable and trending upward (5-10 years)?
+- [ ] Conservative financing? Net Debt / EBITDA < 3
+- [ ] ROIC > 15% consistently (not one good year)?
+- [ ] Can the company raise prices with inflation without losing customers?
+- [ ] Are retained earnings reinvested at high returns OR returned through buybacks?
+- [ ] Who are the main competitors and why won't they eat this company within 5 years?
+
+**Business red flags (each one = a deduction from conviction):**
+- [ ] Revenue depends on 1-2 customers (>20% from one)
+- [ ] The industry is in structural decline (not cyclical!)
+- [ ] The "cheapness" rests on a single abnormally profitable year
+
+## Section 2 — Management and insiders
 
 - [ ] Insider ownership > 5-10%?
-- [ ] Інсайдери за останні 6 міс: купують / нейтрально / продають кластером
-  - Односторонні продажі кластером (як GDDY: 22 продажі, 0 покупок) = серйозний мінус
-- [ ] Capital allocation history: що менеджмент робив з кешем останні 5 років? (buyback за низькою ціною = плюс; M&A на піку = мінус)
-- [ ] Компенсація менеджменту прив'язана до чого? (EPS/TSR = ок; revenue growth будь-якою ціною = мінус)
+- [ ] Insiders over the last 6 months: buying / neutral / selling in a cluster
+  - One-sided cluster selling (like GDDY: 22 sells, 0 buys) = a serious negative
+- [ ] Capital allocation history: what has management done with cash over the last 5 years? (buyback at a low price = positive; M&A at the peak = negative)
+- [ ] What is management compensation tied to? (EPS/TSR = ok; revenue growth at any cost = negative)
 
-## Секція 3 — Фінансова безпека
+## Section 3 — Financial safety
 
-- [ ] FCF позитивний і > net income за 5 років у середньому? (якщо ні — чому earnings не конвертуються в кеш?)
-- [ ] Current liabilities < current assets? (якщо ні — чи є пояснення і ліквідність?)
-- [ ] Боргові maturity: чи є велика стіна рефінансування в найближчі 2 роки?
-- [ ] Чи переживе компанія 2 роки рецесії без розмиття акціонерів?
+- [ ] FCF positive and > net income on average over 5 years? (if not — why aren't earnings converting to cash?)
+- [ ] Current liabilities < current assets? (if not — is there an explanation and liquidity?)
+- [ ] Debt maturities: is there a large refinancing wall in the next 2 years?
+- [ ] Will the company survive 2 years of recession without diluting shareholders?
 
-## Секція 4 — Риски, специфічні для тези
+## Section 4 — Thesis-specific risks
 
-- [ ] Регуляторний ризик: скільки % бізнесу реально під впливом? ___% (урок Admiral: рахувати, не боятись)
-- [ ] AI/технологічний disruption: реальний на горизонті 5 років чи headline fear?
-- [ ] Litigation: справа має substance чи це ambulance chasing?
-- [ ] Що я знаю про цю індустрію такого, чого не знає середній аналітик? (якщо "нічого" — чому я думаю, що бачу те, що вони пропустили?)
+- [ ] Regulatory risk: what % of the business is actually affected? ___% (Admiral lesson: quantify, don't fear)
+- [ ] AI/technological disruption: real on a 5-year horizon or headline fear?
+- [ ] Litigation: does the case have substance or is it ambulance chasing?
+- [ ] What do I know about this industry that the average analyst doesn't? (if "nothing" — why do I think I see what they missed?)
 
-## Секція 5 — AI Committee (adversarial pass)
+## Section 5 — AI Committee (adversarial pass)
 
-- [ ] Прогнав тезу через bear-промпт: "Знайди найсильніші аргументи, чому ця інвестиція втратить гроші. Що ринок бачить правильно, а я пропускаю?"
-- [ ] Найсильніший bear-аргумент: ___
-- [ ] Моя відповідь на нього: ___
-- [ ] Якщо відповіді немає — це не позиція, це надія.
+- [ ] Ran the thesis through the bear prompt: "Find the strongest arguments for why this investment will lose money. What is the market seeing correctly that I'm missing?"
+- [ ] Strongest bear argument: ___
+- [ ] My answer to it: ___
+- [ ] If there's no answer — this isn't a position, it's hope.
 
-## Секція 6 — Розмір і виконання
+## Section 6 — Sizing and execution
 
-- [ ] Conviction чесно визначений: L / M / H / VH
-- [ ] Розмір відповідає conviction (L≤2%, M≤4%, H≤6-8%, VH≤10-15%)?
-- [ ] Розмір такий, що при -50% я НЕ буду панічно продавати? (якщо ні — зменш)
-- [ ] Limit order, не market
-- [ ] Ціна входу ≤ моєї target buy price? (якщо ціна втекла — НЕ chase. Урок Admiral працює в обидва боки: дисципліна по limit коштувала прибутку один раз, але рятує від FOMO десять разів)
-- [ ] Вхід за 2-3 транші, не одним днем (для позицій > 3% портфеля)
-- [ ] Брокер обраний з урахуванням: доступ до біржі / комісія / FIFO наслідки при майбутньому продажу
-- [ ] Курс NBP D-1 зафіксований для PLN cost basis
+- [ ] Conviction honestly determined: L / M / H / VH
+- [ ] Size matches conviction (L≤2%, M≤4%, H≤6-8%, VH≤10-15%)?
+- [ ] Size is such that at -50% I will NOT sell in a panic? (if not — reduce it)
+- [ ] Limit order, not market
+- [ ] Entry price ≤ my target buy price? (if the price got away — do NOT chase. The Admiral lesson works both ways: limit discipline cost me profit once, but it saves me from FOMO ten times)
+- [ ] Entry in 2-3 tranches, not in one day (for positions > 3% of the portfolio)
+- [ ] Broker chosen with these in mind: exchange access / commission / FIFO consequences on a future sale
+- [ ] NBP D-1 exchange rate recorded for PLN cost basis
 
-## Секція 7 — Портфельний контекст
+## Section 7 — Portfolio context
 
-- [ ] Після покупки: скільки % портфеля в цій індустрії? (ліміт: 25% на індустрію в experiment-частині)
-- [ ] Це не 17-та позиція по $500? (мінімальний розмір нової позиції: 2% experiment-капіталу — інакше це watchlist, не інвестиція)
-- [ ] Кеш після покупки ≥ ___% (тримати сухий порох; без кешу в падінні нема чим купувати)
-- [ ] Ця покупка краща за докупівлю НАЙКРАЩОЇ існуючої позиції? (якщо ні — докупи існуючу)
+- [ ] After the purchase: what % of the portfolio is in this industry? (limit: 25% per industry in the experiment portion)
+- [ ] This isn't the 17th position at $500? (minimum size of a new position: 2% of experiment capital — otherwise it's a watchlist item, not an investment)
+- [ ] Cash after the purchase ≥ ___% (keep dry powder; with no cash in a downturn there's nothing to buy with)
+- [ ] Is this purchase better than adding to my BEST existing position? (if not — add to the existing one)
 
 ---
 
-## Фінальне питання
+## Final question
 
-> **Якби ринок закрився на 3 роки завтра — я спокійно тримав би цю позицію?**
+> **If the market closed for 3 years tomorrow — would I calmly hold this position?**
 
-- [ ] Так → виставляй limit order.
-- [ ] Ні → це трейд, не інвестиція. Або зменш розмір до L, або пропусти.
+- [ ] Yes → place the limit order.
+- [ ] No → this is a trade, not an investment. Either reduce the size to L, or skip it.
 
-**Рішення:** купую ___ шт по limit $___ / відхиляю (причина: ___)
+**Decision:** buying ___ shares at limit $___ / rejecting (reason: ___)

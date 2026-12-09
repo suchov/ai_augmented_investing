@@ -9,27 +9,27 @@ statuses:
 
 gates:
   - id: margin_of_safety
-    title: "Запас міцності (Margin of Safety)"
-    prompt: "На скільки може впасти FCF, маржа або мультиплікатор оцінки протягом 3 років, щоб позиція все ще не стала для тебе проблемною? Який буфер безпеки тут закладено?"
+    title: "Margin of Safety"
+    prompt: "How far could FCF, margins, or the valuation multiple fall over the next 3 years before this position becomes a problem for you? What safety buffer is built in?"
     min_detail_check: true
     required_evidence:
-      - "Конкретне падіння FCF / маржі / мультиплікатора у % або абсолютних цифрах"
-      - "Оцінка intrinsic value (base та bear case) і % дисконту до поточної ціни"
-      - "Порівняння з Owner Earnings / ROIC / борговим навантаженням зі звітів"
+      - "Specific decline in FCF / margin / multiple, in % or absolute numbers"
+      - "Intrinsic value estimate (base and bear case) and % discount to the current price"
+      - "Comparison with Owner Earnings / ROIC / debt load from the reports"
 
   - id: anti_fomo_inversion
-    title: "Анти-FOMO та Інверсія"
-    prompt: "Що зараз рухає рішенням — фундаментальні зміни чи страх не встигнути (FOMO)? Які 2–3 сценарії можуть знищити цей бізнес або твою тезу?"
+    title: "Anti-FOMO & Inversion"
+    prompt: "What is driving this decision right now: a fundamental change, or fear of missing out (FOMO)? What 2–3 scenarios could destroy this business or your thesis?"
     min_detail_check: true
     required_evidence:
-      - "Конкретний фундаментальний каталізатор або причина mispricing (хто і чому продає)"
-      - "2–3 конкретні сценарії провалу бізнесу/тези (inversion), а не загальні ринкові ризики"
-      - "Перевірка руху ціни за останні тижні/місяці (чи не є це гонитвою за ралі)"
+      - "A specific fundamental catalyst or reason for the mispricing (who is selling and why)"
+      - "2–3 specific failure scenarios for the business/thesis (inversion), not generic market risks"
+      - "A check of price action over the last weeks/months (are you chasing a rally?)"
 
   - id: exit_kill_criteria
-    title: "Критерії відмови (Exit / Kill Criteria)"
-    prompt: "За якими конкретними фактами або показниками (не просто за рухом ціни) ти визнаєш, що теза помилкова, і закриєш позицію?"
+    title: "Exit / Kill Criteria"
+    prompt: "What specific facts or metrics (not just price movement) would make you conclude the thesis is wrong and close the position?"
     min_detail_check: true
     required_evidence:
-      - "Мінімум 2–3 вимірювані фундаментальні тригери виходу (наприклад, ROIIC < X%, втрата клієнта > Y%, порушення ковенантів, зміна аллокації капіталу)"
-      - "Чітка дія при спрацюванні тригера (повний вихід або перегляд позиції)"
+      - "At least 2–3 measurable fundamental exit triggers (e.g., ROIIC < X%, loss of a customer > Y%, covenant breach, change in capital allocation)"
+      - "A clear action when a trigger fires (full exit or position review)"

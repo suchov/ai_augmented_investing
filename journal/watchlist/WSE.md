@@ -2,46 +2,46 @@
 
 - **status:** passed
 - **added:** 2026-09-28
-- **source:** розмова в claude.ai (розбір бізнесу та governance) → PASS-запис у `decisions.md` 2026-09-28
+- **source:** conversation in claude.ai (breakdown of the business and governance) → PASS entry in `decisions.md` 2026-09-28
 
-## Чому цікаво
+## Why it's interesting
 
-Cross-border payments з власною ліцензованою інфраструктурою замість кореспондентських банків. Економіка масштабу віддається клієнту через зниження ціни переказу — рідкісний випадок, коли демпінг підсилює moat, а не з'їдає його. Бізнес якісний; відмова сталася не через бізнес, а через менеджмент.
+Cross-border payments on its own licensed infrastructure instead of correspondent banks. Economies of scale are passed on to the customer through lower transfer prices — a rare case where price-cutting reinforces the moat rather than eroding it. The business is high quality; the rejection came not from the business but from management.
 
-- **mispricing_category:** — **не кваліфіковано як mispricing.** Падіння ціни пояснюється юридичними ризиками та ризиком відкликання ліцензії, тобто ринок реагує на реальний факт, а не помиляється. Regulatory_fear тут не підходить: страх обґрунтований.
-- **quality_check:** юніт-економіка й moat — сильні; governance — не проходить фільтр. Приховування інформації під час лістингу дискваліфікує незалежно від мультиплікатора.
+- **mispricing_category:** — **not qualified as mispricing.** The price decline is explained by legal risks and the risk of license revocation, i.e. the market is reacting to a real fact, not being wrong. Regulatory_fear doesn't fit here: the fear is justified.
+- **quality_check:** unit economics and moat — strong; governance — fails the filter. Concealing information during the listing is disqualifying regardless of the multiple.
 
-## Рішення
+## Decision
 
-**PASS, 2026-09-28** — повний запис у `decisions.md`.
-Формулювання з журналу: *"maybe a good business but too much reputation risks and hiding information during IPO listings"* / *"a shame — it's a good business, but I need to be consistent"*.
+**PASS, 2026-09-28** — full entry in `decisions.md`.
+Wording from the journal: *"maybe a good business but too much reputation risks and hiding information during IPO listings"* / *"a shame — it's a good business, but I need to be consistent"*.
 
-Це pass за правилом, а не за ціною. Ціна не є аргументом у цьому кейсі.
+This is a pass by rule, not by price. Price is not an argument in this case.
 
-## Тригери
+## Triggers
 
-- **action_price:** — **немає.** Свідомо: жодна ціна не знімає governance-проблему. Якщо ловлю себе на думці "ну от тепер дешево" — це порушення правила, а не нова теза.
-- **next_catalyst:** — (не відстежую активно; ререйтинг не є подією для мене)
-- **kill_criteria:** вже спрацювали → status `passed`
-- **revisit_if:** зміна менеджменту **плюс** документована зміна практик розкриття інформації (не заяви, а факти: новий CEO/CFO, резолюція регулятора на користь компанії, чистий цикл звітності). Артем сам оцінив імовірність як низьку: *"difficult task"*.
+- **action_price:** — **none.** Deliberately: no price removes the governance problem. If I catch myself thinking "well, now it's cheap" — that's a rule violation, not a new thesis.
+- **next_catalyst:** — (not actively tracking; a re-rating is not an event for me)
+- **kill_criteria:** already triggered → status `passed`
+- **revisit_if:** a change in management **plus** a documented change in disclosure practices (not statements, but facts: a new CEO/CFO, a regulatory resolution in the company's favor, a clean reporting cycle). Artem himself assessed the probability as low: *"difficult task"*.
 - **review_date:** 2027-02-01
 
-## Порівняння з BRK.B (обов'язкове поле)
+## Comparison with BRK.B (required field)
 
-Не проходить. Confidence з журналу: менеджменту не довіряю → forward return < BRK.B за визначенням, бо база довіри до алокатора капіталу відсутня. Докупити BRK.B кращий вибір за будь-якої ціни WSE.
+Doesn't pass. Confidence from the journal: I don't trust management → forward return < BRK.B by definition, because the foundation of trust in the capital allocator is missing. Buying more BRK.B is the better choice at any WSE price.
 
-## Лог спостережень
+## Observation log
 
-<!-- append-only, новіше зверху; одне речення на запис -->
-- 2026-09-28: файл був створений помилково як побайтова копія `KSPI.md` — переписаний по `_TEMPLATE.md`.
-- 2026-09-28: PASS. Хороший бізнес, але репутаційні ризики + ризик відкликання ліцензії + приховування інформації при лістингу.
+<!-- append-only, newest on top; one sentence per entry -->
+- 2026-09-28: file was created by mistake as a byte-for-byte copy of `KSPI.md` — rewritten from `_TEMPLATE.md`.
+- 2026-09-28: PASS. Good business, but reputational risks + license revocation risk + concealing information during the listing.
 
-## Питання без відповіді
+## Open questions
 
-<!-- те, що треба дослідити в наступне hyperfocus-вікно -->
-<!-- ЗАПОВНИТИ з розмови в claude.ai — я не маю доступу до історії чатів -->
-- [ ] Який саме епізод "hiding information during IPO listings" — дата, джерело, формулювання претензії?
-- [ ] Який регулятор і яка конкретно ліцензія під ризиком відкликання? Це розслідування, попередження чи вже санкція?
-- [ ] Ціна на момент PASS і на скільки вона вже впала — щоб через рік перевірити калібрування "ринок правий".
-- [ ] Біржа/тікер: WSE — це який лістинг? (у декількох місцях фігурує неоднозначно; зафіксувати)
-- [ ] Чи є в мене письмове правило "governance-fail = автоматичний pass"? Якщо ні — сформулювати в `investment_journal.md`, бо цей кейс його щойно застосував де-факто.
+<!-- things to research in the next hyperfocus window -->
+<!-- FILL IN from the claude.ai conversation — I don't have access to chat history -->
+- [ ] Which exact episode is "hiding information during IPO listings" — date, source, wording of the allegation?
+- [ ] Which regulator and which specific license is at risk of revocation? Is it an investigation, a warning, or already a sanction?
+- [ ] Price at the time of the PASS and how far it has already fallen — so I can check the "market is right" calibration a year from now.
+- [ ] Exchange/ticker: which listing is WSE? (it appears ambiguously in several places; pin it down)
+- [ ] Do I have a written rule "governance fail = automatic pass"? If not, write it into `investment_journal.md`, because this case just applied it de facto.

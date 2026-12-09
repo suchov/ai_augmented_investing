@@ -1,135 +1,135 @@
-# Інвестиційний журнал рішень
+# Investment Decision Journal
 
-> Правило: жодна транзакція не відбувається без запису в журналі ДО виконання ордера.
-> Мета журналу — не облік (для цього tracker), а калібрування власного judgment.
-> Через 12 місяців журнал відповідає на питання: "мої тези спрацьовують чи мені щастить?"
-
----
-
-## Формат запису позиції
-
-Копіюй цей блок для кожної нової тези (навіть якщо рішення = "не купувати").
+> Rule: no transaction happens without a journal entry BEFORE the order is executed.
+> The journal's purpose is not bookkeeping (that's what the tracker is for) but calibrating my own judgment.
+> After 12 months the journal answers the question: "are my theses working, or am I just getting lucky?"
 
 ---
 
-### [TICKER] — [Назва компанії]
+## Position Entry Format
 
-**Дата запису:** YYYY-MM-DD
-**Статус:** `дослідження` | `куплено` | `відхилено` | `закрито`
+Copy this block for every new thesis (even if the decision = "don't buy").
 
-#### 1. Категорія аномалії
-<!-- Одна з 8 категорій. Якщо не можеш обрати одну — це warning sign. -->
-- [ ] Тимчасова проблема (regulatory fear, поганий квартал, lawsuit, кібератака)
+---
+
+### [TICKER] — [Company name]
+
+**Entry date:** YYYY-MM-DD
+**Status:** `research` | `bought` | `rejected` | `closed`
+
+#### 1. Anomaly category
+<!-- One of 8 categories. If you can't pick just one, that's a warning sign. -->
+- [ ] Temporary problem (regulatory fear, bad quarter, lawsuit, cyberattack)
 - [ ] Spin-off
-- [ ] Small cap поза радаром фондів
+- [ ] Small cap off the funds' radar
 - [ ] Forced sellers (index deletion, redemptions, margin calls)
-- [ ] Нудна компанія / нудна індустрія
+- [ ] Boring company / boring industry
 - [ ] Family controlled
-- [ ] Агресивний buyback при високому FCF yield
-- [ ] Складна структура (ринок не хоче читати 300 сторінок)
+- [ ] Aggressive buyback at a high FCF yield
+- [ ] Complex structure (the market doesn't want to read 300 pages)
 
-#### 2. Теза одним реченням
-<!-- Якщо не вміщається в одне речення — теза не готова.
-Формат: "Ринок боїться X, але реальний вплив Y, бо Z."
-Приклад (Admiral): "Ринок боїться регуляторних змін в UK авто-страхуванні,
-але під ризиком лише ~3% бізнесу, а сам бізнес — найефективніший оператор сектору." -->
-
-> ...
-
-#### 3. Чому ринок помиляється САМЕ ЗАРАЗ
-<!-- Хто продає і чому? Якщо немає відповіді — можливо, помиляєшся ти, а не ринок. -->
+#### 2. One-sentence thesis
+<!-- If it doesn't fit in one sentence, the thesis isn't ready.
+Format: "The market fears X, but the real impact is Y, because Z."
+Example (Admiral): "The market fears regulatory changes in UK auto insurance,
+but only ~3% of the business is at risk, and the business itself is the most efficient operator in the sector." -->
 
 > ...
 
-#### 4. Оцінка
+#### 3. Why the market is wrong RIGHT NOW
+<!-- Who is selling and why? If there's no answer, maybe you're the one who's wrong, not the market. -->
 
-| Сценарій | Intrinsic value | Ймовірність | Логіка |
+> ...
+
+#### 4. Valuation
+
+| Scenario | Intrinsic value | Probability | Logic |
 |---|---|---|---|
 | Bear | $ | % | |
 | Base | $ | % | |
 | Bull | $ | % | |
 
-**Поточна ціна:** $
-**Discount до base case:** %
-**Margin of safety достатній?** так / ні (мінімум 30% до base case)
+**Current price:** $
+**Discount to base case:** %
+**Is the margin of safety sufficient?** yes / no (minimum 30% to base case)
 
 #### 5. Pre-mortem
-<!-- Обов'язково. "Минув рік, я втратив 50% на цій позиції. Що сталося?" -->
+<!-- Mandatory. "A year has passed, and I lost 50% on this position. What happened?" -->
 
 > ...
 
-#### 6. Conviction і розмір
+#### 6. Conviction and size
 
 **Conviction:** Low / Medium / High / Very High
-**Відповідний розмір:** L=до 2% | M=до 4% | H=до 6-8% | VH=до 10-15%
-**Фактичний розмір:** ___% портфеля ($___)
-**Якщо фактичний < відповідного — чому?**
-<!-- Урок Admiral: якщо розмір менший за conviction — або додай, або визнай, що conviction нижчий, ніж здається. -->
+**Corresponding size:** L=up to 2% | M=up to 4% | H=up to 6-8% | VH=up to 10-15%
+**Actual size:** ___% of portfolio ($___)
+**If actual < corresponding, why?**
+<!-- Admiral lesson: if the size is smaller than the conviction warrants, either add or admit that the conviction is lower than it seems. -->
 
 > ...
 
-#### 7. Exit triggers (заповнюється ДО покупки)
+#### 7. Exit triggers (fill in BEFORE buying)
 
-- **Продаю при досягненні fair value:** $___ (base case)
-- **Продаю якщо теза зламалась, а саме:** <!-- конкретна перевірювана подія: "bookings не відновились у Q2 звіті", "регулятор прийняв жорстку версію закону" -->
-- **Time stop:** якщо до ___ (дата) теза не почала реалізовуватись — review з упередженням до продажу
-- **Докуповую якщо:** ціна < $___ І теза не змінилась
+- **I sell when fair value is reached:** $___ (base case)
+- **I sell if the thesis breaks, specifically:** <!-- a concrete, verifiable event: "bookings did not recover in the Q2 report", "the regulator adopted the harsh version of the law" -->
+- **Time stop:** if by ___ (date) the thesis hasn't started playing out, review with a bias toward selling
+- **I add if:** price < $___ AND the thesis hasn't changed
 
-#### 8. Виконання
+#### 8. Execution
 
-| Дата | Дія | К-ть | Ціна | Валюта | Курс NBP (D-1) | Сума PLN | Брокер |
+| Date | Action | Qty | Price | Currency | NBP rate (D-1) | Amount PLN | Broker |
 |---|---|---|---|---|---|---|---|
 | | buy/sell | | | | | | |
 
-#### 9. Журнал спостережень
-<!-- Кожен quarterly review, кожна значуща новина — один рядок з датою. -->
+#### 9. Observation log
+<!-- Every quarterly review, every significant news item: one line with a date. -->
 
 - YYYY-MM-DD: ...
 
-#### 10. Закриття позиції (заповнюється після exit)
+#### 10. Position close (fill in after exit)
 
-**Дата закриття:**
-**Результат:** ___% (___PLN) за ___ місяців
-**Результат BRK.B за той самий період:** ___%
-**Результат S&P 500 за той самий період:** ___%
-**Теза спрацювала?** так / частково / ні
-**Що я зрозумів правильно:**
-**Що я пропустив:**
-**Урок одним реченням:**
+**Close date:**
+**Result:** ___% (___PLN) over ___ months
+**BRK.B result over the same period:** ___%
+**S&P 500 result over the same period:** ___%
+**Did the thesis work?** yes / partially / no
+**What I got right:**
+**What I missed:**
+**One-sentence lesson:**
 
 ---
 ---
 
-## Щомісячний benchmark snapshot
+## Monthly Benchmark Snapshot
 
-<!-- Перше число кожного місяця, 10 хвилин. Без цього неможливо оцінити експеримент. -->
+<!-- First of every month, 10 minutes. Without this the experiment can't be evaluated. -->
 
-| Дата | Experiment: realized PLN | Experiment: unrealized PLN | Experiment: total | Deployed capital | Experiment % | BRK.B % (від старту 10/2025) | S&P 500 % (від старту) | Коментар |
+| Date | Experiment: realized PLN | Experiment: unrealized PLN | Experiment: total | Deployed capital | Experiment % | BRK.B % (since start 10/2025) | S&P 500 % (since start) | Comment |
 |---|---|---|---|---|---|---|---|---|
-| 2026-07-01 | +5000 | ≈ -4500 | | | | ~0% | | стартова точка журналу |
+| 2026-07-01 | +5000 | ≈ -4500 | | | | ~0% | | journal starting point |
 | 2026-08-01 | | | | | | | | |
 
 ---
 
-## Квартальний review (шаблон)
+## Quarterly Review (template)
 
-**Квартал:** Q_ 20__
+**Quarter:** Q_ 20__
 
-1. Всі відкриті позиції переглянуто? (30 хв на позицію, рядок у п.9 кожної)
-2. Чи є позиції, де теза зламалась, але я тримаю? Чому?
-3. Чи є позиції в категорії "не хочу фіксувати збиток"? (sunk cost — назвати вголос)
-4. Скільки нових тез записано за квартал? Скільки з них куплено? (ціль: купувати <10% розглянутого)
-5. Порушення власних правил за квартал: ___ (які, чому)
+1. Have all open positions been reviewed? (30 min per position, one line in section 9 of each)
+2. Are there positions where the thesis broke but I'm still holding? Why?
+3. Are there positions in the "I don't want to realize a loss" category? (sunk cost — say it out loud)
+4. How many new theses were written this quarter? How many of them were bought? (goal: buy <10% of what I consider)
+5. Violations of my own rules this quarter: ___ (which, why)
 
 ---
 
-## Річний review (жовтень — річниця експерименту)
+## Annual Review (October — experiment anniversary)
 
-1. Всього тез записано: ___ / куплено: ___ / закрито: ___
-2. Hit rate: тез спрацювало ___ з ___
-3. Середній результат winners: ___% / середній результат losers: ___%
+1. Total theses written: ___ / bought: ___ / closed: ___
+2. Hit rate: theses that worked ___ out of ___
+3. Average result of winners: ___% / average result of losers: ___%
 4. Total experiment return vs BRK.B: ___ vs ___
 5. Total experiment return vs S&P 500: ___ vs ___
-6. Годин витрачено (оцінка): ___ → вартість години: $___
-7. **Рішення:** масштабувати / продовжити як є / скоротити до passive
-8. Найдорожчий урок року:
+6. Hours spent (estimate): ___ → value per hour: $___
+7. **Decision:** scale up / continue as is / cut back to passive
+8. Most expensive lesson of the year:

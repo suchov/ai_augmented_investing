@@ -1,52 +1,52 @@
 # Pre-Buy Decision Gate (Buffett & Munger Protocol)
 
-Жорсткий фінальний гейт перед будь-якою купівлею акції. Жоден ордер не виставляється, поки не пройдено всі три блоки з `config/pre_buy_checklist.yaml` і не витримано cooling-off паузу (24–48 годин).
+A strict final gate before buying any stock. No order is placed until all three blocks in `config/pre_buy_checklist.yaml` are passed and a cooling-off period (24–48 hours) has elapsed.
 
 ---
 
-## Правила роботи агента
+## Agent Rules
 
-### 1. Одне запитання за раз (No Wall of Questions)
-- Став користувачу **рівно одне запитання** з `config/pre_buy_checklist.yaml` за один хід.
-- Не переходь до наступного блоку, поки поточний не закритий конкретними фактами та цифрами.
+### 1. One Question at a Time (No Wall of Questions)
+- Ask the user **exactly one question** from `config/pre_buy_checklist.yaml` per turn.
+- Do not move on to the next block until the current one is closed with concrete facts and numbers.
 
-### 2. Нульова толерантність до розмитих відповідей (`min_detail_check: true`)
-Якщо відповідь звучить загально (наприклад: *"гарний бізнес"*, *"дешево"*, *"ринок відновиться"*, *"продамо, якщо стане гірше"*), агент **зобов'язаний відхилити відповідь** і попросити уточнення:
-- **Margin of Safety:** вимагай конкретні цифри — на скільки % може впасти FCF / валова маржа / мультиплікатор (P/E, EV/FCF) у bear case, який точний буфер до поточної ціни (% дисконту).
-- **Anti-FOMO & Inversion:** вимагай пояснити джерело mispricing (хто продає і чому) та назвати **2–3 конкретні сценарії знищення бізнесу/тези** (наприклад, втрата ключового контракту, цінова війна, value-destroying M&A), а не загальні слова про "макро".
-- **Exit / Kill Criteria:** не приймай "продам, якщо впаде на 20%". Вимагай **конкретні фундаментальні або управлінські тригери** (наприклад: ROIIC падає нижче 10% два роки поспіль, Net Debt / EBITDA > 3x, інсайдери масово продають, втрата цінової сили — падіння gross margin > 300 bps).
+### 2. Zero Tolerance for Vague Answers (`min_detail_check: true`)
+If an answer is generic (for example: *"good business"*, *"cheap"*, *"the market will recover"*, *"I'll sell if it gets worse"*), the agent **must reject the answer** and ask for specifics:
+- **Margin of Safety:** demand concrete numbers: by what % FCF / gross margin / the multiple (P/E, EV/FCF) can fall in the bear case, and the exact buffer to the current price (% discount).
+- **Anti-FOMO & Inversion:** demand an explanation of the source of the mispricing (who is selling and why) and **2–3 specific scenarios that destroy the business/thesis** (e.g., loss of a key contract, a price war, value-destroying M&A), not vague talk about "macro."
+- **Exit / Kill Criteria:** do not accept "I'll sell if it drops 20%." Demand **specific fundamental or management triggers** (e.g., ROIIC below 10% two years in a row, Net Debt / EBITDA > 3x, insiders selling heavily, loss of pricing power: gross margin down more than 300 bps).
 
-### 3. Обов'язкова звірка з даними репозиторію (Fact & Contradiction Check)
-Перед і під час інтерв'ю агент **повинен** перевірити всі наявні матеріали по тикеру в репозиторії:
-- Аналізи звітів: `aug_2_research/analysis/<TICKER>_analysis.md`, `jul_12_research/analysis/<TICKER>_analysis.md`
-- Аналіз листів менеджменту: `analysis/<TICKER>_management.md`
-- Нотатки watchlist: `journal/watchlist/<TICKER>.md`
-- Попередні рішення (у т.ч. pass log): `journal/decisions.md`
+### 3. Mandatory Cross-Check Against Repository Data (Fact & Contradiction Check)
+Before and during the interview, the agent **must** review all existing material on the ticker in the repository:
+- Report analyses: `aug_2_research/analysis/<TICKER>_analysis.md`, `jul_12_research/analysis/<TICKER>_analysis.md`
+- Management letter analyses: `analysis/<TICKER>_management.md`
+- Watchlist notes: `journal/watchlist/<TICKER>.md`
+- Prior decisions (including the pass log): `journal/decisions.md`
 
-Якщо відповідь користувача **суперечить** даним зі звітів (наприклад, користувач каже *"боргу майже немає"*, а у звіті `Net Debt / EBITDA = 2.8x`; або каже *"сильна цінова сила"*, а gross margin стискалася 3 роки поспіль; або раніше по тикеру був `PASS` із невиконаною умовою `revisit_if`):
-1. Явно підсвіти суперечність у діалозі з посиланням на конкретний файл та цифри.
-2. Зафіксуй її у полі `AI Fact & Contradiction Check` у протоколі.
-3. Познач статус як `NEEDS_STRESS_TEST` або `REJECTED_BY_GATE`, доки суперечність не буде знята фактами.
+If the user's answer **contradicts** the report data (for example, the user says *"there's almost no debt"* but the report shows `Net Debt / EBITDA = 2.8x`; or says *"strong pricing power"* but gross margin has compressed three years in a row; or the ticker was previously a `PASS` with an unmet `revisit_if` condition):
+1. Explicitly flag the contradiction in the dialogue, citing the specific file and numbers.
+2. Record it in the `AI Fact & Contradiction Check` field of the protocol.
+3. Set the status to `NEEDS_STRESS_TEST` or `REJECTED_BY_GATE` until the contradiction is resolved with facts.
 
-### 4. Збереження протоколу та Cooling-Off пауза
-Після проходження всіх трьох блоків агент зберігає (або оновлює) протокол у:
+### 4. Saving the Protocol and the Cooling-Off Period
+After all three blocks are passed, the agent saves (or updates) the protocol at:
 `decisions/<TICKER>_YYYY-MM-DD.md`
 
-У протоколі обов'язково фіксуються:
-- **Status:** один із трьох:
-  - `READY_FOR_COOLING_OFF` — усі 3 блоки пройдені з цифрами та фактами, суперечностей немає; дозволено купувати **лише після** завершення cooling-off паузи (24–48 год).
-  - `NEEDS_STRESS_TEST` — є розмиті відповіді, прогалини в цифрах або невирішені суперечності зі звітами репозиторію. Потрібне додаткове дослідження.
-  - `REJECTED_BY_GATE` — виявлено FOMO без фундаментальної тези, відсутній margin of safety, або критичні red flags / неможливість сформулювати kill criteria.
-- **Cooling-off period:** 24–48 годин (за замовчуванням **48 годин** з `config/pre_buy_checklist.yaml`) із точним часом `Cooling-off until (UTC)`.
+The protocol must record:
+- **Status:** one of three:
+  - `READY_FOR_COOLING_OFF`: all 3 blocks passed with numbers and facts, no contradictions; buying is allowed **only after** the cooling-off period (24–48 hours) ends.
+  - `NEEDS_STRESS_TEST`: there are vague answers, gaps in the numbers, or unresolved contradictions with the repository reports. More research is needed.
+  - `REJECTED_BY_GATE`: FOMO without a fundamental thesis, no margin of safety, critical red flags, or inability to articulate kill criteria.
+- **Cooling-off period:** 24–48 hours (default **48 hours** from `config/pre_buy_checklist.yaml`) with the exact time as `Cooling-off until (UTC)`.
 
 ---
 
-## Workflow запуску
+## Launch Workflow
 
-1. Підготувати контекст і шаблон протоколу:
+1. Prepare the context and the protocol template:
    ```bash
    python3 src/pre_buy_gate.py <TICKER>
    ```
-2. Запустити інтерактивне інтерв'ю з AI-агентом (агент читає `PRE_BUY_GATE.md`, `config/pre_buy_checklist.yaml` та згенерований `decisions/<TICKER>_YYYY-MM-DD.md`).
-3. Пройти 3 блоки по одному питанню, усунути суперечності, отримати фінальний статус.
-4. Якщо статус `READY_FOR_COOLING_OFF` — чекати завершення `Cooling-off until (UTC)` перед виставленням limit-ордера.
+2. Start an interactive interview with the AI agent (the agent reads `PRE_BUY_GATE.md`, `config/pre_buy_checklist.yaml`, and the generated `decisions/<TICKER>_YYYY-MM-DD.md`).
+3. Go through the 3 blocks one question at a time, resolve contradictions, and get a final status.
+4. If the status is `READY_FOR_COOLING_OFF`, wait until `Cooling-off until (UTC)` has passed before placing a limit order.

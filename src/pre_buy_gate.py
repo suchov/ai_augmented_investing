@@ -24,28 +24,28 @@ DEFAULT_CONFIG = {
     "gates": [
         {
             "id": "margin_of_safety",
-            "title": "Запас міцності (Margin of Safety)",
+            "title": "Margin of Safety",
             "prompt": (
-                "На скільки може впасти FCF, маржа або мультиплікатор оцінки протягом 3 років, "
-                "щоб позиція все ще не стала для тебе проблемною? Який буфер безпеки тут закладено?"
+                "How far could FCF, margins, or the valuation multiple fall over the next 3 years "
+                "before this position becomes a problem for you? What safety buffer is built in?"
             ),
             "min_detail_check": True,
         },
         {
             "id": "anti_fomo_inversion",
-            "title": "Анти-FOMO та Інверсія",
+            "title": "Anti-FOMO & Inversion",
             "prompt": (
-                "Що зараз рухає рішенням — фундаментальні зміни чи страх не встигнути (FOMO)? "
-                "Які 2–3 сценарії можуть знищити цей бізнес або твою тезу?"
+                "What is driving this decision right now: a fundamental change, or fear of missing out (FOMO)? "
+                "What 2–3 scenarios could destroy this business or your thesis?"
             ),
             "min_detail_check": True,
         },
         {
             "id": "exit_kill_criteria",
-            "title": "Критерії відмови (Exit / Kill Criteria)",
+            "title": "Exit / Kill Criteria",
             "prompt": (
-                "За якими конкретними фактами або показниками (не просто за рухом ціни) "
-                "ти визнаєш, що теза помилкова, і закриєш позицію?"
+                "What specific facts or metrics (not just price movement) "
+                "would make you conclude the thesis is wrong and close the position?"
             ),
             "min_detail_check": True,
         },
