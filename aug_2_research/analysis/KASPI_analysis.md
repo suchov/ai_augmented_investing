@@ -1,6 +1,6 @@
 # KASPI — AI Analyst Summary
 
-*Source: KASPI_ProResearch.pdf.pdf · via claude CLI (opus)*
+*Source: KASPI_ProResearch.pdf · via claude CLI (opus)*
 
 ---
 

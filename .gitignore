@@ -1,1 +1,8 @@
 /my_portfolio/*
+
+# LibreOffice lock files
+.~lock.*#
+
+# Python
+__pycache__/
+*.pyc
