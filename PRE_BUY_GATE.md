@@ -18,8 +18,8 @@ If an answer is generic (for example: *"good business"*, *"cheap"*, *"the market
 
 ### 3. Mandatory Cross-Check Against Repository Data (Fact & Contradiction Check)
 Before and during the interview, the agent **must** review all existing material on the ticker in the repository:
-- Report analyses: `aug_2_research/analysis/<TICKER>_analysis.md`, `jul_12_research/analysis/<TICKER>_analysis.md`
-- Management letter analyses: `analysis/<TICKER>_management.md`
+- Report analyses: `research/analysis/<TICKER>_analysis.md` (dated history, newest entry on top)
+- Management letter analyses: dated sections in `research/analysis/<TICKER>_analysis.md`
 - Watchlist notes: `journal/watchlist/<TICKER>.md`
 - Prior decisions (including the pass log): `journal/decisions.md`
 

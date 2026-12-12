@@ -167,8 +167,7 @@ def gather_repo_context(repo_root: Path, ticker: str) -> tuple[list[str], list[s
         variants.add("KASPI")
 
     candidate_globs = [
-        "aug_2_research/analysis/*.md",
-        "jul_12_research/analysis/*.md",
+        "research/analysis/*.md",
         "analysis/*.md",
         "journal/watchlist/*.md",
     ]

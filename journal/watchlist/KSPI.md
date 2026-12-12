@@ -3,7 +3,7 @@
 **Status:** WATCH — do not buy. The checklist STOP questions are not cleared (see below).
 **Date of entry:** 2026-08-03
 **Price at time of entry:** ~$86.5 (verify before revisit)
-**Sources:** 1Q 2026 release (ir.kaspi.kz/media/1Q_2026_Results.pdf, May 11, 2026); AI-pipeline report aug_2_research/analysis/KASPI_analysis.md
+**Sources:** 1Q 2026 release (ir.kaspi.kz/media/1Q_2026_Results.pdf, May 11, 2026); AI-pipeline report research/analysis/KASPI_analysis.md.md
 
 ---
 

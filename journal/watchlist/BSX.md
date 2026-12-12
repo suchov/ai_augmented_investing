@@ -2,7 +2,7 @@
 
 - **status:** parked
 - **added:** 2026-12-09
-- **source:** July 12 ProResearch screen (`jul_12_research/analysis/BSX_analysis.md`) + FDA approval of SEISMIQ 4CE (Dec 2, 2026)
+- **source:** July 12 ProResearch screen (`research/analysis/BSX_analysis.md`) + FDA approval of SEISMIQ 4CE (Dec 2, 2026)
 
 ## Why it's interesting
 A high-quality medical device franchise (~69% gross margin, 1.8x gross leverage) whose stock is down ~55% from its January 2026 high (~$100.90) after repeated guidance cuts. The market is pricing a permanent growth reset. The open question is how much of the damage is temporary (Q3 cyber incident, tariffs) versus structural (WATCHMAN reimbursement and CLOSURE-AF, Farapulse share loss in electrophysiology).
