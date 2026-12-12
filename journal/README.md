@@ -13,6 +13,8 @@ journal/
 ├── watchlist/
 │   ├── _TEMPLATE.md             # template for a new ticker
 │   └── PGR.md                   # example of a filled-in file
+├── portfolio/
+│   └── _TEMPLATE.md             # owned positions: thesis + kill criteria (no amounts)
 └── .claude/skills/journal/
     └── SKILL.md                 # interview mode for Claude Code
 ```

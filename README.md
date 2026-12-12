@@ -4,6 +4,50 @@
 
 Workflows and systems for value investing automation.
 
+## The process
+
+The AI proposes, I decide. Six steps; the detailed sections below implement them.
+
+**1. Sourcing.** Four channels, all feeding one funnel (tag every idea with its source
+channel, so later we can see which channel produces the best ideas):
+
+* **Quantitative screen of the whole market** (Stage 1 below)
+* **Portfolios of investors I trust:** 13F filings, Dataroma. A free human quality filter.
+  Caveat: US-listed longs only and ~45 days late, so it is an idea source, not a buy signal.
+* **Events that create temporary cheapness:** drawdown from the high, regulatory scandals,
+  spin-offs, index deletions. Temporary fear around an intact business is exactly what we
+  look for (see Step 4 special situations)
+* **Extra idea sources:** Value Investors Club, fund letters
+
+**2. Quality screen.** Filter for 10-year durable economics: high ROIC, stable margins,
+FCF conversion, low debt. For reinvestors, measure conversion with Owner Earnings, not raw FCF.
+
+**3. Price trigger.** Flag watchlist names trading below their own historical valuation
+range **and** below our fair value / `action_price`. History alone can mislead when the
+business has changed.
+
+**4. AI deep read.** A source-cited view of moat, management candor, **why the stock
+dropped**, and the bear case, from filings. Every claim cites the filing and section;
+claims without a source get flagged.
+
+**5. Decision.** I read the primary sources myself, value the business (my own fair value
+first, before seeing the AI's), pass the [Pre-Buy Gate](PRE_BUY_GATE.md), and log the call
+in the decision journal.
+
+**6. Monitor & review.** Candidates list, owned list, daily digest, the
+[Sell / Hold Review](SELL_HOLD_REVIEW.md), and a quarterly calibration of decisions vs outcomes.
+
+| Step | Status |
+|---|---|
+| 1 Sourcing | screens and special situations described; 13F / Dataroma, event feed, VIC and fund letters planned |
+| 2 Quality screen | point-in-time thresholds described; 10-year version planned |
+| 3 Price trigger | fixed `action_price` in watchlist notes; relative-to-history trigger planned |
+| 4 AI deep read | PDF-based today; moving to filings plus fetched data, with citations |
+| 5 Decision | pre-buy gate and journal in place |
+| 6 Monitor & review | structure in place (lists, digest, sell/hold review); automation planned |
+
+---
+
 ## Special situation investing
 
 ### Stage 1 AI screening of the market
@@ -163,6 +207,36 @@ Hard stop before placing any order. Rules in [`PRE_BUY_GATE.md`](PRE_BUY_GATE.md
 
 Generate a decision record with repo context:
 `python3 src/pre_buy_gate.py <TICKER>` → saves to `decisions/<TICKER>_YYYY-MM-DD.md`
+
+### Step 7 Sell / Hold Review (owned positions)
+
+The same interview style for things we own. Rules in [`SELL_HOLD_REVIEW.md`](SELL_HOLD_REVIEW.md),
+questions in [`config/review_checklist.yaml`](config/review_checklist.yaml):
+
+* **Thesis & kill criteria check**: current number for every kill criterion
+* **Valuation vs fair value**: how far is the price, what is the market pricing in
+* **Opportunity cost**: would I buy it today over BRK.B or my best candidate?
+* **Behavior check**: business change or just price/headline?
+
+Statuses: `HOLD_CONFIRMED`, `TRIM`, `EXIT`, `NEEDS_STRESS_TEST`.
+Records are saved to `decisions/<TICKER>_review_YYYY-MM-DD.md`.
+
+## How it all fits together
+
+```
+Screen (daily) → Analyze (AI) → Daily digest → Your decision session → Lists
+```
+
+* **Candidates** (great businesses we are waiting on): `journal/watchlist/TICKER.md`
+  with fair value, action price, next catalyst and kill criteria.
+* **Owned** (positions we hold): `journal/portfolio/TICKER.md` with thesis and kill criteria
+  (shareable). Position sizes and P&L stay private in `my_portfolio/` (git-ignored).
+* **Analysis history**: `research/analysis/TICKER_analysis.md`, one file per ticker,
+  dated sections, newest on top.
+* **Daily digest**: `digest/YYYY-MM-DD.md` (template in `digest/_TEMPLATE.md`). The first section
+  lists the decision sessions waiting for you; the AI proposes, you decide.
+* **Decisions**: `decisions/` holds the gate protocols (buy and sell/hold reviews);
+  `journal/decisions.md` keeps the pass log.
 
 ## Fast growers search
 

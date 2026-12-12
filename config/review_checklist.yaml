@@ -1,0 +1,48 @@
+# Sell / Hold review for owned positions. Mirror of pre_buy_checklist.yaml.
+# DRAFT: questions and statuses to be reviewed and edited by the owner.
+
+# Applies only to discretionary exits (no kill criterion has fired).
+# A fired kill criterion needs no cooling-off, but the default answer becomes EXIT
+# unless the review explains with facts why the trigger no longer applies.
+cooling_off_hours: 24
+
+statuses:
+  - HOLD_CONFIRMED   # all blocks passed, thesis intact
+  - TRIM             # thesis intact but price is above fair value, or position too large
+  - EXIT             # kill criterion fired, thesis broken, or clearly better use of capital
+  - NEEDS_STRESS_TEST  # vague answers, missing numbers, or unresolved contradictions
+
+gates:
+  - id: thesis_check
+    title: "Thesis & Kill Criteria Check"
+    prompt: "Go through each kill criterion from the original thesis. What is the current number for each one, and has anything material happened to the business since we bought?"
+    min_detail_check: true
+    required_evidence:
+      - "Current value of every kill criterion, with source and date"
+      - "New facts since purchase (filings, earnings, management changes, competitors)"
+      - "Any contradiction with research/analysis/<TICKER>_analysis.md or journal/portfolio/<TICKER>.md"
+
+  - id: valuation_check
+    title: "Valuation vs. Fair Value"
+    prompt: "What is the fair value today (base and bear case), and how far is the current price from it? What is the market pricing in right now?"
+    min_detail_check: true
+    required_evidence:
+      - "Updated fair value with assumptions (EPS, multiple) and the change since purchase"
+      - "% to base fair value and % to bear case"
+      - "What the price implies (reverse DCF or implied growth)"
+
+  - id: opportunity_cost
+    title: "Opportunity Cost"
+    prompt: "If you held cash instead, would you buy this company at today's price over BRK.B or your best watchlist candidate? Name the alternative."
+    min_detail_check: true
+    required_evidence:
+      - "Named alternative (BRK.B or a specific candidate) with its price vs fair value"
+      - "Honest ranking: this position vs the alternative, with numbers"
+
+  - id: behavior_check
+    title: "Behavior Check (anti-panic, anti-greed)"
+    prompt: "What triggered this review: a change in the business, or a price move or headline? Would your conclusion be the same if the price were 20% higher or lower?"
+    min_detail_check: true
+    required_evidence:
+      - "Separate facts about the business from price action and headlines"
+      - "A one-sentence pre-mortem: if this decision turns out wrong, why?"
