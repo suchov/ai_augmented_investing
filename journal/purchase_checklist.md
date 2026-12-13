@@ -1,96 +1,83 @@
-# Pre-Purchase Checklist
+# Pre-Purchase Checklist (Quick Human Reference)
 
-> Rule: no order is placed until every section is completed.
-> Any "no" on the STOP questions = I don't buy today. The company isn't going anywhere, and if it does — there will be another one.
-> The completed checklist is stored together with the journal entry.
-> Mandatory final gate before an order: [`../PRE_BUY_GATE.md`](../PRE_BUY_GATE.md) (`python3 src/pre_buy_gate.py <TICKER>` → `decisions/<TICKER>_YYYY-MM-DD.md`).
+> **Canonical rules & numeric thresholds:** [`investment_policy.md`](investment_policy.md) (mirrored in `config/ips.yaml` per [`specs/01_data_state.md`](../specs/01_data_state.md) and [`specs/07_decision_governance.md`](../specs/07_decision_governance.md)).
+> **Mandatory final gate before any order:** [`../PRE_BUY_GATE.md`](../PRE_BUY_GATE.md) (`python3 src/pre_buy_gate.py <TICKER>` → `decisions/<TICKER_ID>_YYYY-MM-DD.md`).
+>
+> Rule: Any "no" on Section 0 = stop; do not buy today. Never record share counts, cost basis, or currency totals in Git-tracked `journal/` files — log execution amounts exclusively in `my_portfolio/` (git-ignored).
 
-**Ticker:** ___ **Date:** ___ **Price at time of checklist:** ___
-
----
-
-## Section 0 — STOP questions (any "no" = stop)
-
-- [ ] Is the thesis written in the journal in one sentence?
-- [ ] Do I understand how the company makes money? (can I explain it in 2 minutes without notes)
-- [ ] Do I know WHY the market is wrong right now? (who is selling and why)
-- [ ] Intrinsic value calculated BY ME (not InvestingPro, not analysts), 3 scenarios?
-- [ ] Margin of safety ≥ 30% to the base case?
-- [ ] Pre-mortem written?
-- [ ] Exit triggers defined and written down?
-- [ ] Is this decision NOT being made on the day I saw the idea? (minimum 48 hours between "interesting" and the order)
+**Ticker:** ___ **Date:** ___ **Market price (normalized currency):** ___
 
 ---
 
-## Section 1 — Business (Buffett's questions)
+## Section 0 — STOP Questions (IPS Mandatory Entry Criteria; any "no" = stop)
 
-- [ ] Is there an identifiable moat? Type: switching costs / network effects / brand / regulatory / cost advantage / data
-- [ ] Are earnings stable and trending upward (5-10 years)?
-- [ ] Conservative financing? Net Debt / EBITDA < 3
-- [ ] ROIC > 15% consistently (not one good year)?
-- [ ] Can the company raise prices with inflation without losing customers?
-- [ ] Are retained earnings reinvested at high returns OR returned through buybacks?
-- [ ] Who are the main competitors and why won't they eat this company within 5 years?
-
-**Business red flags (each one = a deduction from conviction):**
-- [ ] Revenue depends on 1-2 customers (>20% from one)
-- [ ] The industry is in structural decline (not cyclical!)
-- [ ] The "cheapness" rests on a single abnormally profitable year
-
-## Section 2 — Management and insiders
-
-- [ ] Insider ownership > 5-10%?
-- [ ] Insiders over the last 6 months: buying / neutral / selling in a cluster
-  - One-sided cluster selling (like GDDY: 22 sells, 0 buys) = a serious negative
-- [ ] Capital allocation history: what has management done with cash over the last 5 years? (buyback at a low price = positive; M&A at the peak = negative)
-- [ ] What is management compensation tied to? (EPS/TSR = ok; revenue growth at any cost = negative)
-
-## Section 3 — Financial safety
-
-- [ ] FCF positive and > net income on average over 5 years? (if not — why aren't earnings converting to cash?)
-- [ ] Current liabilities < current assets? (if not — is there an explanation and liquidity?)
-- [ ] Debt maturities: is there a large refinancing wall in the next 2 years?
-- [ ] Will the company survive 2 years of recession without diluting shareholders?
-
-## Section 4 — Thesis-specific risks
-
-- [ ] Regulatory risk: what % of the business is actually affected? ___% (Admiral lesson: quantify, don't fear)
-- [ ] AI/technological disruption: real on a 5-year horizon or headline fear?
-- [ ] Litigation: does the case have substance or is it ambulance chasing?
-- [ ] What do I know about this industry that the average analyst doesn't? (if "nothing" — why do I think I see what they missed?)
-
-## Section 5 — AI Committee (adversarial pass)
-
-- [ ] Ran the thesis through the bear prompt: "Find the strongest arguments for why this investment will lose money. What is the market seeing correctly that I'm missing?"
-- [ ] Strongest bear argument: ___
-- [ ] My answer to it: ___
-- [ ] If there's no answer — this isn't a position, it's hope.
-
-## Section 6 — Sizing and execution
-
-- [ ] Conviction honestly determined: L / M / H / VH
-- [ ] Size matches conviction (L≤2%, M≤4%, H≤6-8%, VH≤10-15%)?
-- [ ] Size is such that at -50% I will NOT sell in a panic? (if not — reduce it)
-- [ ] Limit order, not market
-- [ ] Entry price ≤ my target buy price? (if the price got away — do NOT chase. The Admiral lesson works both ways: limit discipline cost me profit once, but it saves me from FOMO ten times)
-- [ ] Entry in 2-3 tranches, not in one day (for positions > 3% of the portfolio)
-- [ ] Broker chosen with these in mind: exchange access / commission / FIFO consequences on a future sale
-- [ ] NBP D-1 exchange rate recorded for PLN cost basis
-
-## Section 7 — Portfolio context
-
-- [ ] After the purchase: what % of the portfolio is in this industry? (limit: 25% per industry in the experiment portion)
-- [ ] This isn't the 17th position at $500? (minimum size of a new position: 2% of experiment capital — otherwise it's a watchlist item, not an investment)
-- [ ] Cash after the purchase ≥ ___% (keep dry powder; with no cash in a downturn there's nothing to buy with)
-- [ ] Is this purchase better than adding to my BEST existing position? (if not — add to the existing one)
+- [ ] **Archetype & thesis:** Classified as `special_situation` or `compounder`, with a one-sentence thesis recorded?
+- [ ] **Circle of competence:** Can I explain how the company makes money in 2 minutes without notes?
+- [ ] **Temporary, fixable drawdown:** Do I know *why* the market is wrong right now (who is selling and why), and verified unit economics are intact (no structural disruption or serial guidance cuts)?
+- [ ] **Independent valuation:** Did *I* calculate a 3-scenario (Bear 25% / Base 50% / Bull 25%) Intrinsic Value at a 9.0% baseline hurdle rate (plus Reverse DCF) — before anchoring on AI or analyst targets?
+- [ ] **Margin of safety ≥ 30%:** Is `Market Price ≤ 0.70 × Weighted IV`?
+- [ ] **BRK.B Benchmark Test:** Does expected annualized return over 3–5 years clear `max(9.0%, BRK.B Implied Return + Δ_hurdle)` net of tax and friction?
+- [ ] **Adversarial pre-mortem & Bear Committee:** Written pre-mortem ("Why this fails") + response to the strongest AI Bear Committee argument?
+- [ ] **Exit / kill criteria:** 2–3 measurable fundamental exit triggers (`kill_criteria` / `revisit_if`) defined and written down?
+- [ ] **Pre-Buy Gate & 48h cool-off:** Passed [`../PRE_BUY_GATE.md`](../PRE_BUY_GATE.md) (`READY_FOR_COOLING_OFF`) and waited out the **48-hour cooling-off period** after finishing research/gate?
 
 ---
 
-## Final question
+## Section 1 — Business & Economic Moat
 
-> **If the market closed for 3 years tomorrow — would I calmly hold this position?**
+- [ ] Identifiable moat source: switching costs / network effects / brand / regulatory license / cost leadership / distribution scale / data?
+- [ ] Durable economics over 5–10 years: consistently high ROIC (`≥ 15%`), stable gross margins (pricing power through inflation)?
+- [ ] Retained earnings reinvested at high incremental returns (`ROIIC ≥ 15%`) OR returned via accretive buybacks/dividends?
+- [ ] Main competitors identified — why won't they erode returns over the next 5 years?
 
-- [ ] Yes → place the limit order.
-- [ ] No → this is a trade, not an investment. Either reduce the size to L, or skip it.
+**Business red flags (require explicit stress-testing or automatic pass):**
+- [ ] Customer concentration (> 20% of revenue from 1–2 customers)
+- [ ] Industry in structural decline (not cyclical)
+- [ ] Apparent cheapness based on peak-cycle or one-off earnings (value cyclicals on mid-cycle normalized earnings)
 
-**Decision:** buying ___ shares at limit $___ / rejecting (reason: ___)
+---
+
+## Section 2 — Management & Governance
+
+- [ ] Owner-oriented capital allocation over the last 3–5 years (accretive reinvestment, counter-cyclical buybacks, no empire-building M&A)?
+- [ ] Meaningful insider alignment/ownership and no unexplained cluster insider selling?
+- [ ] Management candor verified from primary filings / shareholder letters (admits mistakes, tracks promises, zero executive turmoil or governance red flags)?
+- [ ] Compensation aligned with per-share value creation (not revenue growth at any cost)?
+
+---
+
+## Section 3 — Financial Safety (IPS Criterion #3)
+
+- [ ] **Non-financials:** Net cash or `Net Debt / EBITDA ≤ 2.0x`, with no major refinancing walls within the next **24–36 months**?
+- [ ] **Financials (insurers, lenders, payment processors):** Capital adequacy verified directly (solvency ratio, CET1, reserve redundancy, liquidity) and valued on FCFE?
+- [ ] **Cash conversion & earnings quality:** 5-year FCF (or **Owner Earnings** for high-reinvestment compounders) converts cleanly from Net Income; GAAP vs. Adjusted EPS, SBC dilution, and interest-income contribution audited?
+- [ ] Will the business survive a 2-year recession without diluting shareholders?
+
+---
+
+## Section 4 — Thesis-Specific Risks & Adversarial Pass
+
+- [ ] Regulatory / litigation / AI disruption risks quantified as % of business exposed (not hand-waved).
+- [ ] **Bear Committee check:** Strongest argument for permanent capital loss identified and answered with primary-source facts (not hope).
+
+---
+
+## Section 5 — Portfolio Fit & Execution Discipline (IPS Sections 5–7)
+
+- [ ] **No idle cash drag:** Funded by trimming `BRK.B` (in planned tranches) or deploying non-emergency investable cash — **never** touching the external emergency cash reserve.
+- [ ] **Position sizing (IPS targets):** Initial size `≥ 3–5%` (meaningful enough to matter), single active position within IPS cap (`[DECIDE: 20–30%]` max), industry exposure `≤ 25%`, active satellites within target count (`3–6`).
+- [ ] **Drawdown pre-commitment:** Written plan for a `−35%` drawdown without panic selling.
+- [ ] **Limit order discipline:** Limit order at `≤ Target Buy Price` (no chasing rallies); scale in tranches where appropriate.
+- [ ] **Post-execution logging:**
+  - Public thesis & kill criteria → `journal/portfolio/<TICKER_ID>.md` (NO share counts or currency totals).
+  - Decision entry → `journal/decisions.md` (linking `decisions/<TICKER_ID>_YYYY-MM-DD.md`).
+  - Private trade ledger (shares, price, broker, fees, NBP D-1 FX rate for PLN cost basis) → `my_portfolio/` (git-ignored).
+
+---
+
+## Final Behavioral Check
+
+> **If the market closed for 3 years tomorrow — would I calmly hold this business?**
+
+- [ ] Yes → proceed only after the 48-hour cooling-off timestamp (`cooling_off_until_utc`) has elapsed.
+- [ ] No → do not buy; keep on watchlist or log a `PASS` with `revisit_if` in [`decisions.md`](decisions.md).

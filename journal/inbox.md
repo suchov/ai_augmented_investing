@@ -1,9 +1,10 @@
 # Inbox — Idea Capture
 
 <!--
-Format: - YYYY-MM-DD | TICKER | why it caught my eye (one sentence) | source
+Format: - YYYY-MM-DD | TICKER | one-sentence reason it caught my eye | source_channel [| later]
+Valid source_channel tags: screener_a | screener_b | fast_grower | 13f | event | fund_letter | vic | manual
 No evaluation. No analysis. 15 seconds max.
-Claude does the triage on the command "triage inbox".
+The agent does the triage on the command "triage inbox".
 After triage the line is deleted (moved to watchlist/ or to decisions.md as a pass).
 The `later` tag = deliberately postponed, don't touch at the next triage.
 -->

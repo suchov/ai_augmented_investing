@@ -44,4 +44,4 @@ Doesn't pass. Confidence from the journal: I don't trust management → forward 
 - [ ] Which regulator and which specific license is at risk of revocation? Is it an investigation, a warning, or already a sanction?
 - [ ] Price at the time of the PASS and how far it has already fallen — so I can check the "market is right" calibration a year from now.
 - [ ] Exchange/ticker: which listing is WSE? (it appears ambiguously in several places; pin it down)
-- [ ] Do I have a written rule "governance fail = automatic pass"? If not, write it into `investment_journal.md`, because this case just applied it de facto.
+- [ ] Do I have a written rule "governance fail = automatic pass"? If not, write it into `investment_policy.md`, because this case just applied it de facto.

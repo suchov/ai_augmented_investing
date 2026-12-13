@@ -1,34 +1,57 @@
+---
+schema_version: 1
+ticker_id: "TICKER"
+symbol: "TICKER"
+eodhd_symbol: "TICKER.US"
+name: "Company Name"
+currency: "USD"
+status: "owned"                   # owned | exited
+archetype: "compounder"           # special_situation | compounder
+bought: "YYYY-MM-DD"
+buy_record: "decisions/TICKER_YYYY-MM-DD.md"
+analysis_history: "research/analysis/TICKER_analysis.md"
+
+fair_value:
+  bear: null
+  base: null
+  bull: null
+  weighted: null
+  as_of: "YYYY-MM-DD"
+trim_above: null                  # typically 1.10 * weighted IV or thesis target (in normalized currency)
+
+next_catalyst:
+  date: "YYYY-MM-DD"
+  event: "Next earnings / review catalyst"
+
+metrics_to_watch:
+  - "revenue_yoy_growth"
+  - "gross_margin_ltm"
+  - "roic_ltm"
+  - "fcf_conversion"
+
+kill_criteria:
+  - id: "criterion_1"
+    description: "Measurable trigger copied from the Pre-Buy Gate (e.g. ROIIC < 10% two years in a row)"
+    type: "numeric"               # numeric | qualitative
+    metric: "roiic_5y"
+    operator: "lt"                # lt | lte | gt | gte
+    threshold: 0.10
+    consecutive_periods: 2
+    current_value: null
+    last_checked: null
+    status: "unverified"          # ok | warning | triggered | unverified
+action_if_triggered: "open_review_48h" # full_exit | open_review_48h
+---
+
 # TICKER — Company Name
 
-<!-- Owned position: thesis and kill criteria only. Position size, cost basis and P&L
-     live in my_portfolio/ (git-ignored). Never put amounts in this file. -->
-
-- **status:** owned
-- **bought:** YYYY-MM-DD
-- **buy_record:** `decisions/TICKER_YYYY-MM-DD.md` (the pre-buy gate protocol)
+<!-- Owned position: thesis, valuation, and kill criteria ONLY.
+     Share counts, cost basis, broker details, and P&L live strictly in my_portfolio/ (git-ignored).
+     NEVER put dollar/PLN amounts or share counts in this file. -->
 
 ## Thesis
-2-3 sentences. Enough that in 6 months, coming in "cold," you understand why we own this.
-
-- **why_mispriced:** who was selling and why (from the gate)
-- **quality_check:** moat, ROIC, management, in one line
-
-## Valuation
-- **fair_value:** $X (base) / $Y (bear) / $Z (bull), as of YYYY-MM-DD
-- **trim_above:** price where the margin of safety is gone
-- **analysis_history:** `research/analysis/TICKER_analysis.md`
-
-## Kill criteria
-<!-- Measurable triggers copied from the pre-buy gate. Update "current" at each review. -->
-- [ ] trigger 1 (e.g., ROIIC < 10% two years in a row). **Current:** ...
-- [ ] trigger 2 (e.g., Net Debt / EBITDA > 3x). **Current:** ...
-- [ ] trigger 3 (e.g., gross margin down > 300 bps). **Current:** ...
-- **action_if_triggered:** full exit | open a sell/hold review within 48h
-
-## Monitoring
-- **next_catalyst:** event + date
-- **metrics_to_watch:** the numbers the daily digest should track for this company
+2–3 sentences. Enough that in 6 months, coming in "cold," you understand why we own this, who was selling, and the moat.
 
 ## Review log
-<!-- append-only, newest on top; one sentence per entry; full records in decisions/TICKER_review_YYYY-MM-DD.md -->
-- YYYY-MM-DD: HOLD_CONFIRMED / TRIM / EXIT — one sentence
+<!-- append-only, newest on top; full protocols live in decisions/TICKER_review_YYYY-MM-DD.md -->
+- YYYY-MM-DD: INITIAL_BUY — ...

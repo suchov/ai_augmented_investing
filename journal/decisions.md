@@ -1,12 +1,13 @@
 # Decisions Log
 
 <!--
-Write an entry ONLY at the moment of action: buy / sell / add / trim / pass.
+Write an entry ONLY at the moment of action: BUY / SELL / ADD / TRIM / PASS / HOLD_REVIEW.
 New entries go on top. Every entry is self-contained: readable without context.
-Filled in via interview mode (tell Claude: "journal: decision on TICKER").
+Filled in via interview mode (tell the agent: "journal: decision on TICKER").
+NEVER put share counts, portfolio dollar/PLN totals, or cost basis here (keep those in my_portfolio/).
 
-Calibration review: once a quarter, anchored to the release of the Semper Augustus letter.
-Pass: for every entry with a review_date in the past, what I predicted vs what happened.
+Calibration review: once a quarter, anchored to Berkshire 10-Q releases and the Semper Augustus letter.
+Pass: for every entry with review_date <= today, compare what was predicted vs what happened against BRK.B.
 -->
 
 ---
@@ -87,20 +88,27 @@ Rule: no reallocation without a named alternative that clears the BRK.B benchmar
 
 ---
 
-## YYYY-MM-DD · BUY · TICKER (template)
+## YYYY-MM-DD · BUY · TICKER_ID (template)
+<!-- DECISION in: BUY | SELL | ADD | TRIM | PASS | HOLD_REVIEW -->
 
-- **decision:** buy | sell | add | trim | pass
-- **price / size:** $X · Y% of portfolio
-- **mispricing_category:** regulatory_fear | temporary_problem | complexity_overreaction
+- **ticker_id:** TICKER_ID
+- **decision:** buy | sell | add | trim | pass | hold_review
+- **archetype:** special_situation | compounder
+- **source_channel:** screener_a | screener_b | fast_grower | 13f | event | fund_letter | vic | manual
+- **mispricing_category:** regulatory_fear | temporary_problem | complexity_overreaction | spin_off | forced_selling | other | none
+- **price_at_decision:** 123.45 USD        # market price only; NO portfolio dollar/PLN amounts or share counts
+- **gate_record:** decisions/TICKER_ID_YYYY-MM-DD.md
 - **thesis:** 2-3 sentences — why the market is wrong and why I'm right
 - **must_be_true:** 2-3 verifiable statements
 - **kill_criteria:** what would force me to sell regardless of price
-- **expected_outcome:** approx. annual return + horizon
-- **confidence:** 0-100%
+- **expected_cagr:** 0.15 (3–5y horizon)
+- **confidence:** 75                       # integer 0–100
 - **base_rate_check:** how often have similar situations (this mispricing category) worked out historically?
-- **vs_BRK:** why is this better than simply adding to BRK.B? (the default alternative)
+- **vs_BRK:** why does this beat holding/adding to BRK.B after tax and friction? (mandatory default alternative)
 - **emotional_state:** fatigue / excitement / fear / calm — honestly
-- **review_date:** date of the first thesis check
+- **revisit_if:** mandatory for PASS entries
+- **review_date:** YYYY-MM-DD              # default +2 quarters
+- **review:** pending                      # filled during quarterly calibration (2x2 outcome taxonomy + lesson)
 
 ---
 

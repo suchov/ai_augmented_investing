@@ -1,4 +1,16 @@
 /my_portfolio/*
+/data/*
+
+# Environment & secrets
+.env
+.env.*
+
+# Virtual environments
+venv/
+.venv/
+
+# OS & editor files
+.DS_Store
 
 # LibreOffice lock files
 .~lock.*#
