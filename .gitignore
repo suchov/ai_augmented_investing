@@ -1,5 +1,5 @@
-/my_portfolio/*
-/data/*
+/my_portfolio/
+/data/
 
 # Environment & secrets
 .env
