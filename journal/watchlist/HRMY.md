@@ -1,3 +1,60 @@
+---
+schema_version: 1
+ticker_id: "HRMY"
+symbol: "HRMY"
+eodhd_symbol: "HRMY.US"
+name: "Harmony Biosciences Holdings, Inc."
+currency: "USD"
+status: "active"
+archetype: "special_situation"
+source_channel: "manual"
+mispricing_category: "complexity_overreaction"
+added: "2026-11-20"
+updated: "2026-11-20"
+
+fair_value:
+  bear: 30.7
+  base: 43.8
+  bull: 70.8
+  weighted: 47.2
+  weights: { bear: 0.25, base: 0.50, bull: 0.25 }
+  method: "dcf"
+  hurdle_rate: 0.09
+  as_of: "2026-11-20"
+
+triggers:
+  action_price: 33.1               # 30% MoS to weighted IV (verify actual net cash & escrow first)
+  historical_multiple_metric: "pe_ttm"
+  historical_percentile_max: 25
+
+next_catalyst:
+  date: "2027-04-01"
+  event: "FDA PDUFA for pitolisant GR (+ Q4 2026 report in Feb/Mar 2027)"
+
+kill_criteria:
+  - id: "early_generic_loe"
+    description: "Adverse patent ruling or pediatric exclusivity denial brings generics before July 2030"
+    type: "qualitative"
+    metric: null
+    operator: null
+    threshold: null
+    status: "ok"
+  - id: "patient_adds_stall"
+    description: "Net WAKIX patient adds fall below 100 for two consecutive quarters"
+    type: "qualitative"
+    metric: null
+    operator: null
+    threshold: null
+    status: "ok"
+  - id: "net_cash_drop"
+    description: "Actual net cash falls below $0.85B after MSN escrow, debt, and R&D spending"
+    type: "qualitative"
+    metric: null
+    operator: null
+    threshold: null
+    status: "unverified"
+---
+
 # HRMY — Harmony Biosciences Holdings (Nasdaq: HRMY)
 
 **Status:** WATCH — candidate. **Thesis type: finite-life asset** (WAKIX patent exclusivity expires ~2030). Price ≈ the MoS 30% price and ≈ my Bear scenario; checklist not complete (pre-mortem is a draft, cash/escrow/debt not verified).

@@ -1,3 +1,46 @@
+---
+schema_version: 1
+ticker_id: "PGR"
+symbol: "PGR"
+eodhd_symbol: "PGR.US"
+name: "The Progressive Corporation"
+currency: "USD"
+status: "active"
+archetype: "compounder"
+source_channel: "manual"
+mispricing_category: "temporary_problem"
+added: "2026-08-01"
+updated: "2026-08-01"
+
+fair_value:
+  bear: null
+  base: null
+  bull: null
+  weighted: null
+  weights: { bear: 0.25, base: 0.50, bull: 0.25 }
+  method: "fcfe_dcf"
+  hurdle_rate: 0.09
+  as_of: "2026-08-01"
+
+triggers:
+  action_price: null               # fill in after valuation update (or panic drawdown > 20%)
+  historical_multiple_metric: "p_b"
+  historical_percentile_max: 25
+
+next_catalyst:
+  date: "2027-01-15"
+  event: "Monthly underwriting release & FY2026 full-year combined ratio"
+
+kill_criteria:
+  - id: "telematics_moat_loss"
+    description: "Structural loss of telematics advantage (OEM / Tesla insurance) or combined ratio > 100% for four consecutive quarters"
+    type: "qualitative"
+    metric: null
+    operator: null
+    threshold: null
+    status: "ok"
+---
+
 # PGR — Progressive Corp (example of a completed entry)
 
 - **status:** active

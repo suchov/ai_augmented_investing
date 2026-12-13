@@ -15,7 +15,7 @@ Pass: for every entry with review_date <= today, compare what was predicted vs w
 ## 2026-08-15 — BRK.B: Urge to reallocate — no action, conditions defined
 
 **Ticker:** BRK.B
-**Position:** 335 shares @ ~$495.29 avg cost, price $504.03, +1.77% unrealized (~91% of portfolio)
+**Price at decision:** $504.03 USD (+1.77% unrealized, ~91% portfolio anchor; exact share count & cost basis in `my_portfolio/holdings.yaml`)
 **Decision type:** Hold / trim / exit review (triggered by discomfort, slitely thesis change - Albert deploying capital agressively)
 **Verdict:** **No action.** Conditions defined below.
 
@@ -51,7 +51,7 @@ Rule: no reallocation without a named alternative that clears the BRK.B benchmar
 
 ## Structural / tax context
 
-- Currently PL tax resident: 19% Belka on realized gains. Trivial today (~$550 on ~$2.9K gain) — tax is NOT a reason to defer now.
+- Currently PL tax resident: 19% Belka on realized gains. Trivial at ~+1.8% unrealized gain — tax is NOT a reason to defer now.
 - Cyprus non-dom scenario (0% CGT on securities) materially changes *when* to realize gains over a multi-year horizon. This IS a legitimate reason to be slow — realize large gains after residency change, not before, if the move happens.
 
 ## revisit_if

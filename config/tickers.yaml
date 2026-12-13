@@ -1,0 +1,112 @@
+# Canonical Ticker Registry & Alias/Currency Normalization
+# Schema defined in specs/01_data_state.md Section 3.2.
+
+version: 1
+tickers:
+  BRKB:
+    symbol: "BRK.B"
+    eodhd_symbol: "BRK-B.US"
+    name: "Berkshire Hathaway Inc. Class B"
+    exchange: "NYSE"
+    currency: "USD"
+    quote_unit_multiplier: 1.0
+    cik: "0001067983"
+    aliases: ["BRK.B", "BRK-B", "BRK/B"]
+    ir_urls:
+      - "https://www.berkshirehathaway.com/reports.html"
+
+  ADYEN:
+    symbol: "ADYEN"
+    eodhd_symbol: "ADYEN.AS"
+    name: "Adyen N.V."
+    exchange: "XAMS"
+    currency: "EUR"
+    quote_unit_multiplier: 1.0
+    cik: null
+    aliases: ["ADYEN.AS", "ADYEY"]
+    ir_urls:
+      - "https://www.adyen.com/investor-relations"
+
+  ADM:
+    symbol: "ADM.L"
+    eodhd_symbol: "ADM.LSE"
+    name: "Admiral Group plc"
+    exchange: "LSE"
+    currency: "GBP"
+    quote_unit_multiplier: 0.01   # LSE quotes in GBX (pence) -> normalize to GBP
+    cik: null
+    aliases: ["ADML", "ADM.L", "ADM.LSE"]
+    ir_urls:
+      - "https://www.admiralgroup.co.uk/investor-relations"
+
+  AXP:
+    symbol: "AXP"
+    eodhd_symbol: "AXP.US"
+    name: "American Express Company"
+    exchange: "NYSE"
+    currency: "USD"
+    quote_unit_multiplier: 1.0
+    cik: null
+    aliases: ["AXP.US"]
+    ir_urls:
+      - "https://ir.americanexpress.com/"
+
+  BSX:
+    symbol: "BSX"
+    eodhd_symbol: "BSX.US"
+    name: "Boston Scientific Corporation"
+    exchange: "NYSE"
+    currency: "USD"
+    quote_unit_multiplier: 1.0
+    cik: "0000885725"
+    aliases: ["BSX.US"]
+    ir_urls:
+      - "https://investors.bostonscientific.com/"
+
+  HRMY:
+    symbol: "HRMY"
+    eodhd_symbol: "HRMY.US"
+    name: "Harmony Biosciences Holdings, Inc."
+    exchange: "NASDAQ"
+    currency: "USD"
+    quote_unit_multiplier: 1.0
+    cik: null
+    aliases: ["HRMY.US"]
+    ir_urls:
+      - "https://ir.harmonybiosciences.com/"
+
+  KSPI:
+    symbol: "KSPI"
+    eodhd_symbol: "KSPI.US"
+    name: "Joint Stock Company Kaspi.kz"
+    exchange: "NASDAQ"
+    currency: "USD"
+    quote_unit_multiplier: 1.0
+    cik: null
+    aliases: ["KASPI", "KSPI.US"]
+    ir_urls:
+      - "https://ir.kaspi.kz/"
+
+  PGR:
+    symbol: "PGR"
+    eodhd_symbol: "PGR.US"
+    name: "The Progressive Corporation"
+    exchange: "NYSE"
+    currency: "USD"
+    quote_unit_multiplier: 1.0
+    cik: null
+    aliases: ["PGR.US"]
+    ir_urls:
+      - "https://investors.progressive.com/"
+
+  WSE:
+    symbol: "WISE.L"
+    eodhd_symbol: "WISE.LSE"
+    name: "Wise plc"
+    exchange: "LSE"
+    currency: "GBP"
+    quote_unit_multiplier: 0.01   # LSE quotes in GBX (pence) -> normalize to GBP
+    cik: null
+    aliases: ["WSE", "WISE", "WISE.L", "WISE.LSE"]
+    ir_urls:
+      - "https://wise.com/owners/"

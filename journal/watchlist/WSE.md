@@ -1,3 +1,46 @@
+---
+schema_version: 1
+ticker_id: "WSE"
+symbol: "WISE.L"
+eodhd_symbol: "WISE.LSE"
+name: "Wise plc"
+currency: "GBP"
+status: "passed"
+archetype: "compounder"
+source_channel: "manual"
+mispricing_category: "other"
+added: "2026-09-28"
+updated: "2026-09-28"
+
+fair_value:
+  bear: null
+  base: null
+  bull: null
+  weighted: null
+  weights: { bear: 0.25, base: 0.50, bull: 0.25 }
+  method: "dcf"
+  hurdle_rate: 0.09
+  as_of: "2026-09-28"
+
+triggers:
+  action_price: null               # deliberate PASS by governance rule (no price overrides governance failure)
+  historical_multiple_metric: null
+  historical_percentile_max: null
+
+next_catalyst:
+  date: "2027-02-01"
+  event: "Scheduled PASS calibration review (revisit only on management change + clean disclosure cycle)"
+
+kill_criteria:
+  - id: "governance_disclosure_fail"
+    description: "Governance/reputation risk & license revocation overhang — triggered PASS"
+    type: "qualitative"
+    metric: null
+    operator: null
+    threshold: null
+    status: "triggered"
+---
+
 # WSE — Wise plc
 
 - **status:** passed

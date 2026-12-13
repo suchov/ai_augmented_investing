@@ -132,8 +132,8 @@ Nothing in the decision. Two independent estimates put fair value near $510 and 
 
 ## Order placed (2026-11-01)
 
-- **Order:** SELL BRK.B (Interactive Brokers), Limit $560.00, time in force GTC, Outside RTH off.
-- **Quantity:** ~50% of the position. Exact share count: [fill in]. The other ~half stays.
+- **Order:** SELL BRK.B, Limit $560.00, time in force GTC, Outside RTH off.
+- **Quantity:** ~50% of the position (exact share count & broker details kept in `my_portfolio/`). The other ~half stays.
 - **Why $560:** about 10% above my weighted DCF value ($510) and near the bull case ($559), and it matches the new threshold "price ≥ $559 → review trimming toward lower concentration."
 - **Why partial:** the main issue is concentration (92.7%), not the valuation call. I am not claiming BRK.B is a bad holding.
 
@@ -151,7 +151,7 @@ BRK.B weight falls from ~92.7% to ≈ 46–47%. Rest of portfolio assumed flat:
 ### Costs of this action (recorded honestly)
 
 1. **Foregone upside** if the rotation continues or Q3 is strong. My base case return from holding is ~8% per year.
-2. **Tax drag.** If the average cost is still ~$495.29 (from the 2026-08-15 entry; check IBKR lots for the real number), gain ≈ $65 per share, tax at 19% ≈ $12 per share ≈ 2.2% of proceeds. A replacement must beat BRK.B by roughly 0.4–0.5 points per year over 5 years to cover it (my arithmetic). Verify the tax rules and the residency question from the 2026-08-15 entry before the order fills.
+2. **Tax drag.** At ~13% unrealized gain on a $560 exit, 19% Polish Belka tax costs ~2.2% of gross proceeds (~0.4–0.5 p.p./yr over 5 years; verify exact FIFO lot basis in `my_portfolio/`). Verify the tax rules and the residency question from the 2026-08-15 entry before the order fills.
 3. **Reinvestment risk.** My alternatives are my own models with many assumptions. Adyen passes the 30% margin of safety only up to a hurdle of ~10%, and its pre-mortem and 48-hour rule are not done.
 4. **FX and execution.** Proceeds arrive in USD; conversion has a cost. A GTC order can fill while I am not watching.
 5. **No downside protection.** A resting limit sell does nothing if the price falls.
@@ -170,7 +170,7 @@ Not decided yet. Proposed default (edit): keep in USD cash until a named alterna
 
 ### After a fill
 
-Record shares sold and the average price, the realized gain (for the annual tax return), the new BRK.B weight, and where the cash went.
+Record shares sold, execution price, realized gain (for PIT-38), and cash allocation strictly in `my_portfolio/transactions.yaml` and `my_portfolio/holdings.yaml`.
 
 ## Caveats
 

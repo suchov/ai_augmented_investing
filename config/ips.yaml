@@ -1,0 +1,48 @@
+# Machine-Readable Investment Policy Statement (IPS)
+# Canonical numeric mirror of journal/investment_policy.md per specs/01_data_state.md Section 4.1.
+
+version: 1
+updated: "2026-12-13"
+
+benchmark:
+  ticker_id: "BRKB"
+  eodhd_symbol: "BRK-B.US"
+  fair_value_bear: 464.0
+  fair_value_base: 508.0
+  fair_value_bull: 559.0
+  fair_value_weighted: 510.0
+  implied_annual_return: 0.076     # updated on quarterly BRK.B review
+  hurdle_spread: 0.035             # [DECIDE: 0.03 - 0.04] Δ_hurdle above BRK.B
+
+valuation:
+  base_discount_rate: 0.09
+  sensitivity_rates: [0.08, 0.09, 0.10, 0.11]
+  scenario_weights:
+    bear: 0.25
+    base: 0.50
+    bull: 0.25
+  min_margin_of_safety: 0.30       # target buy price <= 0.70 * weighted IV
+
+action_matrix:                     # price / weighted_iv bands
+  strong_buy_max: 0.70
+  accumulate_max: 0.95
+  hold_max: 1.10
+  # > 1.10 up to bull_iv = trim; > bull_iv = exit
+
+portfolio_limits:
+  max_single_active_position: 0.25 # [DECIDE: 0.20 - 0.30]
+  min_initial_position: 0.03
+  target_active_positions_min: 3
+  target_active_positions_max: 6
+  max_industry_weight: 0.25
+
+governance:
+  pre_buy_cooling_off_hours: 48
+  discretionary_exit_cooling_off_hours: 24
+  time_stop_months: 24
+  default_review_quarters: 2
+
+tax:
+  jurisdiction: "PL"
+  capital_gains_rate: 0.19
+  after_tax_cash_yield: 0.028

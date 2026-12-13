@@ -95,7 +95,7 @@ $$\text{Candidate Expected Annual Return} \ge \max\Big(9.0\%,\; \text{BRK.B Impl
 | **Baseline Anchor (BRK.B)** | $\approx 90\text{–}93\%$ | Default capital anchor; trimmed only for qualified candidates |
 | **Max Single Active Position** | — | **[DECIDE: 20% – 30%]** of total portfolio |
 | **Active Satellite Positions** | Minimal | **[DECIDE: 3 – 6]** high-conviction ideas |
-| **Emergency Cash Reserve (Outside Portfolio)** | $50,000 | 6 months of living expenses (untouchable buffer) |
+| **Emergency Cash Reserve (Outside Portfolio)** | Funded (see `my_portfolio/holdings.yaml`) | 6 months of living expenses (untouchable buffer) |
 
 ### Principles of Allocation:
 - **No Idle Cash Drag:** Capital that does not have an active, high-conviction home trading at $\ge 30\%$ margin of safety resides in the baseline anchor (BRK.B), not cash.
@@ -163,7 +163,7 @@ BRK.B occupies a unique dual role in this portfolio:
 2. **The Default Capital Store (Core Anchor):** When the broader market is expensive and zero opportunities offer a $\ge 30\%$ margin of safety, capital is parked in BRK.B rather than decaying in low-yield cash.
 
 ### Current BRK.B Positioning (as of November 2026)
-- **Position:** ~330 shares @ ~$495.29 average cost basis (Price ~$574.50; +16% unrealized gain; ~90–93% of liquid portfolio).
+- **Position:** Core anchor (~90–93% of liquid portfolio; +16% unrealized gain at ~$574.50; exact share count & cost basis kept strictly in `my_portfolio/holdings.yaml`).
 - **Valuation Assessment:**
   - Bear IV: **$464** | Base IV: **$508** | Bull IV: **$559** | Weighted IV: **$510**
   - Current price ($574.50) is ~12.6% above weighted IV and above Bull IV ($559).
@@ -171,11 +171,11 @@ BRK.B occupies a unique dual role in this portfolio:
 
 ### Orderly Transition Mechanics (Tranches to Fund Active Ideas)
 Because BRK.B is currently trading in the "Trim / Reallocate" zone ($> 110\%$ of IV and $>$ Bull IV), capital can be incrementally unlocked to fund active candidates that clear the 7 entry criteria:
-- **Tranche Sizing:** Reallocate in planned tranches of ~25% of the position (~82 shares $\approx \$47,000$ per tranche).
+- **Tranche Sizing:** Reallocate in planned tranches of ~25% of the position per tranche.
 - **Trigger Condition:** A tranche is sold **only** when a concrete active candidate (e.g., Adyen, Broadridge, Admiral, etc.) completes the full checklist, passes the pre-mortem, and fulfills the 48-hour cool-off rule.
 - **Execution:** Use GTC limit orders across scaling price thresholds ($575 / $590 / $605 / $620) or as qualified investment opportunities are ready to be funded.
 - **Tax Cost Benchmark (Poland 19% Belka):**
-  - Tranche of 82 shares at $575: proceeds $\approx \$47,150$; taxable gain $\approx \$6,536$; tax $\approx \$1,242$ (~2.6% of gross proceeds).
+  - At ~$575 (~16% unrealized gain), 19% capital gains tax equals ~2.6% of gross tranche proceeds (~0.4–0.5 p.p./yr drag over 5 years).
   - Net proceeds readily fund high-conviction ideas requiring higher hurdle rates ($> 11\%$).
 
 ---
@@ -201,7 +201,7 @@ flowchart TD
 ## 9. Risk Management & Behavioral Safeguards
 
 - **Pre-commitment on Drawdowns:** Explicit written action plan for a −35% drawdown in any core or satellite position before entering the trade.
-- **Forced Liquidation Prevention:** Maintain the external $50,000 cash reserve to prevent selling portfolio holdings during market downturns to cover living expenses.
+- **Forced Liquidation Prevention:** Maintain the external 6-month emergency cash reserve (tracked in `my_portfolio/holdings.yaml`) to prevent selling portfolio holdings during market downturns to cover living expenses.
 - **Time Horizon:** Never deploy capital into equities that may be required within the next 3 to 5 years.
 - **Adversarial Red-Teaming:** Mandatory execution of the AI Bear Prompt on every candidate before order entry: *"Present the strongest thesis why this company will permanently lose capital. What is the consensus pricing in that I am failing to see?"*
 

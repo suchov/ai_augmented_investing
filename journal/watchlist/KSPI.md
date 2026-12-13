@@ -1,3 +1,53 @@
+---
+schema_version: 1
+ticker_id: "KSPI"
+symbol: "KSPI"
+eodhd_symbol: "KSPI.US"
+name: "Joint Stock Company Kaspi.kz"
+currency: "USD"
+status: "parked"
+archetype: "special_situation"
+source_channel: "manual"
+mispricing_category: "complexity_overreaction"
+added: "2026-08-03"
+updated: "2026-08-03"
+
+fair_value:
+  bear: null
+  base: null
+  bull: null
+  weighted: null
+  weights: { bear: 0.25, base: 0.50, bull: 0.25 }
+  method: "dcf"
+  hurdle_rate: 0.09
+  as_of: "2026-08-03"
+
+triggers:
+  action_price: 70.0               # accelerate analysis below $70 with unchanged fundamentals (needs IV first)
+  historical_multiple_metric: "pe_ttm"
+  historical_percentile_max: 25
+
+next_catalyst:
+  date: "2027-02-28"
+  event: "FY2026 results (test funding cost absorption, NPL trend, Türkiye/Hepsiburada)"
+
+kill_criteria:
+  - id: "credit_quality_deterioration"
+    description: "NPLs keep rising above 7% with falling coverage and rising cost of risk"
+    type: "qualitative"
+    metric: null
+    operator: null
+    threshold: null
+    status: "warning"
+  - id: "governance_sanctions"
+    description: "Material adverse ruling in class action or confirmed governance / sanctions breach"
+    type: "qualitative"
+    metric: null
+    operator: null
+    threshold: null
+    status: "unverified"
+---
+
 # KSPI — Kaspi.kz (Nasdaq ADR)
 
 **Status:** WATCH — do not buy. The checklist STOP questions are not cleared (see below).

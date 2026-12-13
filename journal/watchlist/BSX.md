@@ -1,3 +1,53 @@
+---
+schema_version: 1
+ticker_id: "BSX"
+symbol: "BSX"
+eodhd_symbol: "BSX.US"
+name: "Boston Scientific Corporation"
+currency: "USD"
+status: "parked"
+archetype: "special_situation"
+source_channel: "manual"
+mispricing_category: "temporary_problem"
+added: "2026-12-09"
+updated: "2026-12-09"
+
+fair_value:
+  bear: 40.0
+  base: 55.0
+  bull: 75.0
+  weighted: 54.5
+  weights: { bear: 0.30, base: 0.50, bull: 0.20 }
+  method: "scenario_multiple"
+  hurdle_rate: 0.09
+  as_of: "2026-12-09"
+
+triggers:
+  action_price: 41.0
+  historical_multiple_metric: "ev_ebitda"
+  historical_percentile_max: 25
+
+next_catalyst:
+  date: "2027-02-01"
+  event: "Q4 2026 earnings + FY27 guidance (plus WATCHMAN FDA label / CMS NCD)"
+
+kill_criteria:
+  - id: "organic_growth_collapse"
+    description: "WATCHMAN decline proves structural (label/NCD denied or delayed past 2027) AND FY27 organic revenue growth guided below 5%"
+    type: "qualitative"
+    metric: null
+    operator: null
+    threshold: null
+    status: "ok"
+  - id: "leverage_breach"
+    description: "Net Debt / EBITDA exceeds 3.0x post-Penumbra deal"
+    type: "numeric"
+    metric: "net_debt_to_ebitda"
+    operator: "gt"
+    threshold: 3.0
+    status: "ok"
+---
+
 # BSX — Boston Scientific
 
 - **status:** parked

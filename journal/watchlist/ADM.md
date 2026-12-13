@@ -1,3 +1,46 @@
+---
+schema_version: 1
+ticker_id: "ADM"
+symbol: "ADM.L"
+eodhd_symbol: "ADM.LSE"
+name: "Admiral Group plc"
+currency: "GBP"
+status: "parked"
+archetype: "special_situation"
+source_channel: "manual"
+mispricing_category: "temporary_problem"
+added: "2026-10-05"
+updated: "2026-10-05"
+
+fair_value:
+  bear: 25.01
+  base: 36.01
+  bull: 46.53
+  weighted: 35.89
+  weights: { bear: 0.25, base: 0.50, bull: 0.25 }
+  method: "fcfe_dcf"
+  hurdle_rate: 0.09
+  as_of: "2026-10-05"
+
+triggers:
+  action_price: 25.12              # GBP (2,512p — 30% MoS to weighted IV)
+  historical_multiple_metric: "pe_ttm"
+  historical_percentile_max: 25
+
+next_catalyst:
+  date: "2027-03-05"
+  event: "FY2026 full-year results (H2 UK motor recovery & COR check)"
+
+kill_criteria:
+  - id: "insurance_margin_erosion"
+    description: "Further structural compression of insurance service margin below 15% or adverse FCA/Ogden intervention"
+    type: "qualitative"
+    metric: null
+    operator: null
+    threshold: null
+    status: "ok"
+---
+
 # ADM — Admiral Group plc (LSE: ADM)
 
 **Status:** WATCH — do not buy. Price ≈ base-case IV, no margin of safety (MoS).

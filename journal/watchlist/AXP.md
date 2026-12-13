@@ -1,3 +1,46 @@
+---
+schema_version: 1
+ticker_id: "AXP"
+symbol: "AXP"
+eodhd_symbol: "AXP.US"
+name: "American Express Company"
+currency: "USD"
+status: "parked"
+archetype: "compounder"
+source_channel: "manual"
+mispricing_category: "temporary_problem"
+added: "2026-10-05"
+updated: "2026-10-05"
+
+fair_value:
+  bear: 242.0
+  base: 345.0
+  bull: 420.0
+  weighted: 338.0
+  weights: { bear: 0.25, base: 0.50, bull: 0.25 }
+  method: "fcfe_dcf"
+  hurdle_rate: 0.09
+  as_of: "2026-10-05"
+
+triggers:
+  action_price: 237.0              # 30% MoS to weighted IV at 9% hurdle
+  historical_multiple_metric: "pe_ttm"
+  historical_percentile_max: 25
+
+next_catalyst:
+  date: "2026-10-23"
+  event: "Q3 2026 results (EPS guidance, credit quality, card fee growth)"
+
+kill_criteria:
+  - id: "premium_franchise_erosion"
+    description: "Sustained deceleration in billed business / card fees or severe credit-loss deterioration"
+    type: "qualitative"
+    metric: null
+    operator: null
+    threshold: null
+    status: "ok"
+---
+
 # AXP — American Express Company (NYSE: AXP)
 
 **Status:** WATCH — do not buy. At a 9% hurdle the price is below weighted IV, but there is no 30% MoS; at a 10% hurdle the price ≈ fair value.
