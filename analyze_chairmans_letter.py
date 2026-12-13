@@ -1,45 +1,46 @@
 #!/usr/bin/env python3
 """
-Step 2.5 — Moat & Management: Chairman's Letter Analyzer (Claude CLI edition)
-==============================================================================
+Step 2.5 — Moat & Management: Chairman's Letter Analyzer
+========================================================
 Reads a Chairman's Letter / CEO Letter PDF (from an Annual Report, 10-K front
 matter, or AIM Annual Report) and scores management candor, capital-allocation
-track record, and moat signals using Claude CLI.
+track record, and moat signals through a pluggable LLM backend (`call_llm`
+placeholder — wire up Antigravity or any other model CLI/SDK when rebuilding).
 
 Designed for small/micro-caps (UK AIM, TSXV, Warsaw GPW, etc.) where
 InvestingPro ProResearch reports often lack nuanced management commentary.
 
 REQUIREMENTS:
-    - Claude Code CLI installed and logged in.  Check with:  claude --version
     - pypdf for text extraction:  pip install pypdf
+    - An LLM backend implemented in `call_llm()` below.
 
 USAGE:
     cd /Users/artemsychov/projects/ai_augmented_investing
 
     # Analyze a Chairman's Letter PDF alone:
-    python analyze_chairmans_letter.py letters/COMPANY_AnnualReport.pdf
+    python3 analyze_chairmans_letter.py letters/COMPANY_AnnualReport.pdf
 
     # Analyze with the matching ProResearch PDF for cross-reference:
-    python analyze_chairmans_letter.py letters/COMPANY_AnnualReport.pdf \\
-        --pro-research aug_2_research/COMPANY_ProResearch.pdf
+    python3 analyze_chairmans_letter.py letters/COMPANY_AnnualReport.pdf \\
+        --pro-research research/reports/COMPANY_ProResearch.pdf
 
     # Specify ticker (auto-detected from filename by default):
-    python analyze_chairmans_letter.py letters/report.pdf --ticker XYZ
+    python3 analyze_chairmans_letter.py letters/report.pdf --ticker XYZ
 
-    # Pick a model:
-    python analyze_chairmans_letter.py letters/report.pdf --model sonnet
+    # Pick a model name passed to call_llm():
+    python3 analyze_chairmans_letter.py letters/report.pdf --model default
 
-Outputs -> ./analysis/<TICKER>_management.md
+Outputs -> ./research/analysis/<TICKER>_management.md
 """
 
 import argparse
-import subprocess
 import sys
 from pathlib import Path
 
-OUT_DIR = Path("/Users/artemsychov/projects/ai_augmented_investing/analysis")
-DEFAULT_MODEL = "opus"
-STDIN_CAP_BYTES = 9_500_000
+REPO_ROOT = Path(__file__).resolve().parent
+OUT_DIR = REPO_ROOT / "research" / "analysis"
+DEFAULT_MODEL = "default"
+INPUT_CAP_BYTES = 9_500_000
 
 
 SYSTEM_PROMPT = """You are a disciplined value-investing analyst specializing in management quality assessment, in the tradition of Warren Buffett. You are given the text of a Chairman's Letter, CEO Letter, or front section of an Annual Report for a single company. If a ProResearch report summary is also provided, cross-reference the two. Analyze ONLY what the text supports; where it lacks data for a question, write "Not covered — verify in full filing" rather than inventing. Be concise, cite specific quotes from the letter, and keep a skeptical, owner-minded tone. Do not use any tools or read any files; just analyze the text you are given and print the result.
@@ -105,27 +106,13 @@ If a ProResearch report summary was included:
 One paragraph: is this a management team you'd trust with your capital for 5+ years? What is the single most important thing to verify next (proxy statement, insider filings, past letters for promise-tracking)?"""
 
 
-def check_cli():
-    try:
-        r = subprocess.run(["claude", "--version"],
-                           capture_output=True, text=True, timeout=30)
-        if r.returncode == 0:
-            print(f"Using claude CLI: {r.stdout.strip()}")
-            return True
-    except (FileNotFoundError, subprocess.TimeoutExpired):
-        pass
-    print("ERROR: `claude` CLI not found or not responding.")
-    print("Install Claude Code and log in (run `claude` once interactively), then retry.")
-    return False
-
-
 def extract_pdf_text(path):
     from pypdf import PdfReader
     reader = PdfReader(str(path))
     parts = [p.extract_text() or "" for p in reader.pages]
     text = "\n\n".join(t for t in parts if t.strip()).strip()
-    if len(text.encode("utf-8")) > STDIN_CAP_BYTES:
-        text = text.encode("utf-8")[:STDIN_CAP_BYTES].decode("utf-8", "ignore")
+    if len(text.encode("utf-8")) > INPUT_CAP_BYTES:
+        text = text.encode("utf-8")[:INPUT_CAP_BYTES].decode("utf-8", "ignore")
     return text
 
 
@@ -140,20 +127,28 @@ def guess_ticker(path):
     return stem.upper()[:6]
 
 
+def call_llm(prompt: str, system_prompt: str, input_text: str, model: str) -> str:
+    """Universal LLM runner placeholder.
+
+    Replace this body with your preferred backend (e.g., Antigravity CLI/SDK,
+    Gemini API, or another model runner) and return the generated Markdown.
+    """
+    raise NotImplementedError(
+        "LLM backend not configured yet. Implement `call_llm()` in "
+        "analyze_chairmans_letter.py (e.g., using Antigravity or another model SDK/CLI)."
+    )
+
+
 def analyze(text, ticker, model):
-    """Run claude -p once, piping the combined text on stdin."""
+    """Run the configured LLM backend on the combined text."""
     prompt = (f"Analyze the Chairman's Letter / CEO Letter for ticker {ticker}. "
-              f"The full text follows on stdin. Produce the structured management analysis.")
-    cmd = [
-        "claude", "-p", prompt,
-        "--model", model,
-        "--append-system-prompt", SYSTEM_PROMPT,
-        "--max-turns", "1",
-    ]
-    r = subprocess.run(cmd, input=text, capture_output=True, text=True, timeout=600)
-    if r.returncode != 0:
-        raise RuntimeError(r.stderr.strip() or f"claude exited with code {r.returncode}")
-    return r.stdout.strip()
+              f"The full text follows. Produce the structured management analysis.")
+    return call_llm(
+        prompt=prompt,
+        system_prompt=SYSTEM_PROMPT,
+        input_text=text,
+        model=model,
+    ).strip()
 
 
 def main():
@@ -180,8 +175,6 @@ def main():
         print(f"[skip] {ticker} — management analysis exists (use --overwrite to redo)")
         sys.exit(0)
 
-    if not check_cli():
-        sys.exit(1)
     try:
         import pypdf  # noqa: F401
     except ImportError:
@@ -224,9 +217,9 @@ def main():
     header = (f"# {ticker} — Management Quality Analysis\n\n"
               f"*Source: {letter_path.name}"
               f"{' + ' + Path(args.pro_pdf).name if args.pro_pdf else ''}"
-              f" · via claude CLI ({args.model})*\n\n---\n\n")
+              f" · model: {args.model}*\n\n---\n\n")
     out_path.write_text(header + analysis, encoding="utf-8")
-    print(f"saved -> analysis/{out_path.name}")
+    print(f"saved -> research/analysis/{out_path.name}")
 
 
 if __name__ == "__main__":

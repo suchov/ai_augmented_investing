@@ -154,7 +154,7 @@ alongside the ProResearch PDF so the AI can score management quality directly.
 * Are insiders buying or selling?
 
 Script: `analyze_chairmans_letter.py` — extracts text from the Chairman's Letter PDF
-and runs the management-candor analysis via Claude CLI.
+and runs the management-candor analysis via the script's LLM runner (`call_llm` placeholder).
 
 ### Step 3 watchlist checking
 
